@@ -1,5 +1,31 @@
 [
   {
+    "id": "19bd4c5911fb",
+    "title": "Inscrições abertas",
+    "organization": "Instituto Federal do Ceará (IFCE)",
+    "category": "editais",
+    "summary": "",
+    "url": "https://ifce.edu.br/campus/reitoria/estude-no-ifce/processo-seletivo-complementar-20271-cursos-tecnicos-multicampi-edital-262026/",
+    "source": "IFCE — Portal de Editais",
+    "action_label": "Ver edital",
+    "eligibility": {
+      "summary": "Consulte o edital oficial.",
+      "any_university": null,
+      "free": true,
+      "remuneration": null,
+      "benefits": "Ver edital oficial"
+    },
+    "modality": "não informada",
+    "location": "Ceará, Brasil",
+    "scope": "brasil",
+    "area": "Educação, Pesquisa e Extensão",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "pt",
+    "collected_at": "2026-12-08T01:20:31.742584+00:00",
+    "last_verified_at": "2026-12-08T01:20:31.742584+00:00"
+  },
+  {
     "id": "4b275ce2739a",
     "title": "IFCE lança Processo Seletivo Complementar para cursos técnicos em 19 campi",
     "organization": "Instituto Federal do Ceará (IFCE)",
@@ -22,8 +48,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-07T07:08:33.043992+00:00",
-    "last_verified_at": "2026-12-07T07:08:33.043992+00:00"
+    "collected_at": "2026-12-08T01:20:31.743062+00:00",
+    "last_verified_at": "2026-12-08T01:20:31.743062+00:00"
   },
   {
     "id": "a9bf327e4e4a",
@@ -48,8 +74,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-07T07:08:33.046163+00:00",
-    "last_verified_at": "2026-12-07T07:08:33.046163+00:00"
+    "collected_at": "2026-12-08T01:20:31.745109+00:00",
+    "last_verified_at": "2026-12-08T01:20:31.745109+00:00"
   },
   {
     "id": "da2346baee53",
@@ -74,8 +100,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-07T07:08:33.046379+00:00",
-    "last_verified_at": "2026-12-07T07:08:33.046379+00:00"
+    "collected_at": "2026-12-08T01:20:31.745315+00:00",
+    "last_verified_at": "2026-12-08T01:20:31.745315+00:00"
   },
   {
     "id": "a14123b1e9c9",
@@ -100,8 +126,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-07T07:08:33.046586+00:00",
-    "last_verified_at": "2026-12-07T07:08:33.046586+00:00"
+    "collected_at": "2026-12-08T01:20:31.745529+00:00",
+    "last_verified_at": "2026-12-08T01:20:31.745529+00:00"
   },
   {
     "id": "316c6583a95b",
@@ -126,8 +152,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-07T07:08:33.046945+00:00",
-    "last_verified_at": "2026-12-07T07:08:33.046945+00:00"
+    "collected_at": "2026-12-08T01:20:31.745900+00:00",
+    "last_verified_at": "2026-12-08T01:20:31.745900+00:00"
   },
   {
     "id": "d28fe3b6fd39",
@@ -152,8 +178,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-07T07:08:33.047163+00:00",
-    "last_verified_at": "2026-12-07T07:08:33.047163+00:00"
+    "collected_at": "2026-12-08T01:20:31.746117+00:00",
+    "last_verified_at": "2026-12-08T01:20:31.746117+00:00"
   },
   {
     "id": "2e2ce310aecf",
@@ -178,8 +204,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-07T07:08:33.047336+00:00",
-    "last_verified_at": "2026-12-07T07:08:33.047336+00:00"
+    "collected_at": "2026-12-08T01:20:31.746294+00:00",
+    "last_verified_at": "2026-12-08T01:20:31.746294+00:00"
   },
   {
     "id": "8fd5488f101e",
@@ -204,8 +230,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-07T07:08:33.047672+00:00",
-    "last_verified_at": "2026-12-07T07:08:33.047672+00:00"
+    "collected_at": "2026-12-08T01:20:31.746613+00:00",
+    "last_verified_at": "2026-12-08T01:20:31.746613+00:00"
   },
   {
     "id": "971ac4cf94fd",
@@ -230,34 +256,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-07T07:08:33.047838+00:00",
-    "last_verified_at": "2026-12-07T07:08:33.047838+00:00"
-  },
-  {
-    "id": "bbc40f662e09",
-    "title": "Pós-graduação (Especialização, Mestrado e Doutorado) [Fortaleza] Seleção para o Mestrado Acadêmico em Ciência da Computação (PPGCC) - Turma 2027 - Edital nº 43/2026 Edital: 43/2026 - IFCE/Fortaleza domain Seleção para: Fortaleza",
-    "organization": "Instituto Federal do Ceará (IFCE)",
-    "category": "editais",
-    "summary": "",
-    "url": "https://ifce.edu.br/campus/fortaleza/estude-no-ifce/selecao-mestrado-ciencia-da-computacao-ppgcc-turma2027/",
-    "source": "IFCE — Portal de Editais",
-    "action_label": "Ver edital",
-    "eligibility": {
-      "summary": "Consulte o edital oficial.",
-      "any_university": null,
-      "free": true,
-      "remuneration": null,
-      "benefits": "Ver edital oficial"
-    },
-    "modality": "não informada",
-    "location": "Ceará, Brasil",
-    "scope": "brasil",
-    "area": "Educação, Pesquisa e Extensão",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "pt",
-    "collected_at": "2026-12-07T07:08:33.048011+00:00",
-    "last_verified_at": "2026-12-07T07:08:33.048011+00:00"
+    "collected_at": "2026-12-08T01:20:31.746787+00:00",
+    "last_verified_at": "2026-12-08T01:20:31.746787+00:00"
   },
   {
     "id": "e9a14855afdb",
@@ -282,86 +282,8 @@
     "deadline": "Oct 27 - Dec 22, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.156698+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.156698+00:00"
-  },
-  {
-    "id": "86cec2aeb206",
-    "title": "Reddit’s Game of the Day Hackathon",
-    "organization": "reddit",
-    "category": "hackathons",
-    "summary": "Hackathon aberto (Online). Temas: Beginner Friendly, Gaming.",
-    "url": "https://redditgameofday2026.devpost.com/",
-    "source": "Devpost",
-    "action_label": "Inscrever-se",
-    "eligibility": {
-      "summary": "Aberto ao público (verifique regras no link oficial).",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "$ 35,000"
-    },
-    "modality": "online",
-    "location": "Online",
-    "scope": "internacional",
-    "area": "Tecnologia e Inovação",
-    "deadline": "Nov 11 - Dec 08, 2026",
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:54.156746+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.156746+00:00"
-  },
-  {
-    "id": "1cf9ceb17d79",
-    "title": "QNX Global Hackathon",
-    "organization": "QNX",
-    "category": "hackathons",
-    "summary": "Hackathon aberto (Online). Temas: IoT, Machine Learning/AI, Open Ended.",
-    "url": "https://qnx.devpost.com/",
-    "source": "Devpost",
-    "action_label": "Inscrever-se",
-    "eligibility": {
-      "summary": "Aberto ao público (verifique regras no link oficial).",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "$ 50,000"
-    },
-    "modality": "online",
-    "location": "Online",
-    "scope": "internacional",
-    "area": "Tecnologia e Inovação",
-    "deadline": "Nov 02 - Dec 15, 2026",
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:54.156770+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.156770+00:00"
-  },
-  {
-    "id": "eb978b30c33f",
-    "title": "Deck the Pixels",
-    "organization": "Google",
-    "category": "hackathons",
-    "summary": "Hackathon aberto (Online). Temas: Design, Machine Learning/AI, Low/No Code.",
-    "url": "https://deckthepixels.devpost.com/",
-    "source": "Devpost",
-    "action_label": "Inscrever-se",
-    "eligibility": {
-      "summary": "Aberto ao público (verifique regras no link oficial).",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "$ 25,000"
-    },
-    "modality": "online",
-    "location": "Online",
-    "scope": "internacional",
-    "area": "Tecnologia e Inovação",
-    "deadline": "Nov 10 - Dec 07, 2026",
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:54.156790+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.156790+00:00"
+    "collected_at": "2026-12-08T01:20:53.702667+00:00",
+    "last_verified_at": "2026-12-08T01:20:53.702667+00:00"
   },
   {
     "id": "4b113a63db84",
@@ -386,8 +308,60 @@
     "deadline": "Nov 11, 2026 - Jan 11, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.156811+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.156811+00:00"
+    "collected_at": "2026-12-08T01:20:53.702713+00:00",
+    "last_verified_at": "2026-12-08T01:20:53.702713+00:00"
+  },
+  {
+    "id": "86cec2aeb206",
+    "title": "Reddit’s Game of the Day Hackathon",
+    "organization": "reddit",
+    "category": "hackathons",
+    "summary": "Hackathon aberto (Online). Temas: Beginner Friendly, Gaming.",
+    "url": "https://redditgameofday2026.devpost.com/",
+    "source": "Devpost",
+    "action_label": "Inscrever-se",
+    "eligibility": {
+      "summary": "Aberto ao público (verifique regras no link oficial).",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "$ 35,000"
+    },
+    "modality": "online",
+    "location": "Online",
+    "scope": "internacional",
+    "area": "Tecnologia e Inovação",
+    "deadline": "Nov 11 - Dec 08, 2026",
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-08T01:20:53.702742+00:00",
+    "last_verified_at": "2026-12-08T01:20:53.702742+00:00"
+  },
+  {
+    "id": "1cf9ceb17d79",
+    "title": "QNX Global Hackathon",
+    "organization": "QNX",
+    "category": "hackathons",
+    "summary": "Hackathon aberto (Online). Temas: IoT, Machine Learning/AI, Open Ended.",
+    "url": "https://qnx.devpost.com/",
+    "source": "Devpost",
+    "action_label": "Inscrever-se",
+    "eligibility": {
+      "summary": "Aberto ao público (verifique regras no link oficial).",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "$ 50,000"
+    },
+    "modality": "online",
+    "location": "Online",
+    "scope": "internacional",
+    "area": "Tecnologia e Inovação",
+    "deadline": "Nov 02 - Dec 15, 2026",
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-08T01:20:53.702763+00:00",
+    "last_verified_at": "2026-12-08T01:20:53.702763+00:00"
   },
   {
     "id": "074a65c6a224",
@@ -412,8 +386,8 @@
     "deadline": "Nov 17, 2026 - Jan 12, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.156833+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.156833+00:00"
+    "collected_at": "2026-12-08T01:20:53.702787+00:00",
+    "last_verified_at": "2026-12-08T01:20:53.702787+00:00"
   },
   {
     "id": "9af10713428c",
@@ -438,8 +412,8 @@
     "deadline": "Dec 01, 2026 - Jan 25, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.156852+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.156852+00:00"
+    "collected_at": "2026-12-08T01:20:53.702807+00:00",
+    "last_verified_at": "2026-12-08T01:20:53.702807+00:00"
   },
   {
     "id": "dc4a7a9f8460",
@@ -464,8 +438,8 @@
     "deadline": "Oct 20 - Dec 21, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.156874+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.156874+00:00"
+    "collected_at": "2026-12-08T01:20:53.702827+00:00",
+    "last_verified_at": "2026-12-08T01:20:53.702827+00:00"
   },
   {
     "id": "e8f6939c593a",
@@ -490,8 +464,60 @@
     "deadline": "Nov 11 - Dec 11, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.156894+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.156894+00:00"
+    "collected_at": "2026-12-08T01:20:53.702851+00:00",
+    "last_verified_at": "2026-12-08T01:20:53.702851+00:00"
+  },
+  {
+    "id": "30cbfe7a508a",
+    "title": "Build with AI - PICO Space Program",
+    "organization": "XR Bootcamp",
+    "category": "hackathons",
+    "summary": "Hackathon aberto (Online). Temas: AR/VR, Machine Learning/AI, Web.",
+    "url": "https://pico-space-program.devpost.com/",
+    "source": "Devpost",
+    "action_label": "Inscrever-se",
+    "eligibility": {
+      "summary": "Aberto ao público (verifique regras no link oficial).",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "$ 51,000"
+    },
+    "modality": "online",
+    "location": "Online",
+    "scope": "internacional",
+    "area": "Tecnologia e Inovação",
+    "deadline": "Nov 18, 2026 - Feb 01, 2027",
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-08T01:20:53.702874+00:00",
+    "last_verified_at": "2026-12-08T01:20:53.702874+00:00"
+  },
+  {
+    "id": "f77b8342997a",
+    "title": "Codeforces Round (Div. 2)",
+    "organization": "Codeforces",
+    "category": "competicoes",
+    "summary": "Competição de programação competitiva (CF).",
+    "url": "https://codeforces.com/contest/2297",
+    "source": "Codeforces",
+    "action_label": "Participar",
+    "eligibility": {
+      "summary": "Aberto a qualquer participante com conta no Codeforces.",
+      "any_university": true,
+      "free": true,
+      "remuneration": false,
+      "benefits": "Ranking / experiência em algoritmos"
+    },
+    "modality": "online",
+    "location": "Online",
+    "scope": "internacional",
+    "area": "Programação Competitiva",
+    "deadline": "15/12/2026 14:35 UTC",
+    "status": "UPCOMING",
+    "language": "en",
+    "collected_at": "2026-12-08T01:20:54.234112+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.234112+00:00"
   },
   {
     "id": "c891c19933a6",
@@ -516,8 +542,8 @@
     "deadline": "14/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.434325+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.434325+00:00"
+    "collected_at": "2026-12-08T01:20:54.234156+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.234156+00:00"
   },
   {
     "id": "9ee0a899799c",
@@ -542,12 +568,12 @@
     "deadline": "13/12/2026 08:05 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.434386+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.434386+00:00"
+    "collected_at": "2026-12-08T01:20:54.234183+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.234183+00:00"
   },
   {
     "id": "66a76b025176",
-    "title": "Codeforces Round (Div. 3)",
+    "title": "Codeforces Round 1140 (Div. 3)",
     "organization": "Codeforces",
     "category": "competicoes",
     "summary": "Competição de programação competitiva (ICPC).",
@@ -568,8 +594,8 @@
     "deadline": "11/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.434404+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.434404+00:00"
+    "collected_at": "2026-12-08T01:20:54.234199+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.234199+00:00"
   },
   {
     "id": "1fea5bfed971",
@@ -594,8 +620,8 @@
     "deadline": "08/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.434422+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.434422+00:00"
+    "collected_at": "2026-12-08T01:20:54.234214+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.234214+00:00"
   },
   {
     "id": "040f72854f08",
@@ -620,8 +646,8 @@
     "deadline": "08/12/2026 11:00 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.434439+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.434439+00:00"
+    "collected_at": "2026-12-08T01:20:54.234231+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.234231+00:00"
   },
   {
     "id": "453371101909",
@@ -646,8 +672,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.666243+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.666243+00:00"
+    "collected_at": "2026-12-08T01:20:54.711193+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.711193+00:00"
   },
   {
     "id": "db02eb7cab54",
@@ -672,8 +698,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.666341+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.666341+00:00"
+    "collected_at": "2026-12-08T01:20:54.711295+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.711295+00:00"
   },
   {
     "id": "1e21b1ce7794",
@@ -698,8 +724,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.666419+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.666419+00:00"
+    "collected_at": "2026-12-08T01:20:54.711367+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.711367+00:00"
   },
   {
     "id": "2d57d367060c",
@@ -724,8 +750,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.666490+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.666490+00:00"
+    "collected_at": "2026-12-08T01:20:54.711442+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.711442+00:00"
   },
   {
     "id": "1e1636ec5153",
@@ -750,8 +776,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.666563+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.666563+00:00"
+    "collected_at": "2026-12-08T01:20:54.711520+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.711520+00:00"
   },
   {
     "id": "06052ef31ad2",
@@ -776,8 +802,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.666623+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.666623+00:00"
+    "collected_at": "2026-12-08T01:20:54.711583+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.711583+00:00"
   },
   {
     "id": "c44f54057f0c",
@@ -802,8 +828,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.666693+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.666693+00:00"
+    "collected_at": "2026-12-08T01:20:54.711668+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.711668+00:00"
   },
   {
     "id": "3462cba5027c",
@@ -828,8 +854,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.666750+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.666750+00:00"
+    "collected_at": "2026-12-08T01:20:54.711729+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.711729+00:00"
   },
   {
     "id": "6d79e2e11c14",
@@ -854,8 +880,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.666817+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.666817+00:00"
+    "collected_at": "2026-12-08T01:20:54.711800+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.711800+00:00"
   },
   {
     "id": "85699fdbe08f",
@@ -880,8 +906,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.666900+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.666900+00:00"
+    "collected_at": "2026-12-08T01:20:54.711888+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.711888+00:00"
   },
   {
     "id": "fa2fa876aad3",
@@ -906,8 +932,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.666957+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.666957+00:00"
+    "collected_at": "2026-12-08T01:20:54.711948+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.711948+00:00"
   },
   {
     "id": "b26a3010d429",
@@ -932,8 +958,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.667020+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.667020+00:00"
+    "collected_at": "2026-12-08T01:20:54.712016+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.712016+00:00"
   },
   {
     "id": "ec87bb40db5f",
@@ -958,8 +984,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.667081+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.667081+00:00"
+    "collected_at": "2026-12-08T01:20:54.712080+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.712080+00:00"
   },
   {
     "id": "f54a955fc58a",
@@ -984,8 +1010,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.667153+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.667153+00:00"
+    "collected_at": "2026-12-08T01:20:54.712156+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.712156+00:00"
   },
   {
     "id": "8b62ebb4ed35",
@@ -1010,8 +1036,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:54.667215+00:00",
-    "last_verified_at": "2026-12-07T07:08:54.667215+00:00"
+    "collected_at": "2026-12-08T01:20:54.712221+00:00",
+    "last_verified_at": "2026-12-08T01:20:54.712221+00:00"
   },
   {
     "id": "85b6192db757",
@@ -1036,16 +1062,16 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-07T07:08:56.448363+00:00",
-    "last_verified_at": "2026-12-07T07:08:56.448363+00:00"
+    "collected_at": "2026-12-08T01:20:56.703963+00:00",
+    "last_verified_at": "2026-12-08T01:20:56.703963+00:00"
   },
   {
-    "id": "32b242643813",
-    "title": "Specifications Writer - EV Construction (Anticipated Opening)",
-    "organization": "Turner & Townsend",
+    "id": "979b7c96ab37",
+    "title": "Staff Integration Engineer",
+    "organization": "ÅURA",
     "category": "estagios",
-    "summary": "Turner & Townsend — other. Company Description Turner &amp; Townsend is a global professional services company with over 22,000 people in more than 60 countries.Â Working with our clients across real estate, infrastructu...",
-    "url": "https://remoteOK.com/remote-jobs/remote-specifications-writer-ev-construction-anticipated-opening-turner-townsend-1138652",
+    "summary": "ÅURA — devops. Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality b...",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
     "source": "RemoteOK",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1062,16 +1088,16 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:57.040179+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.040179+00:00"
+    "collected_at": "2026-12-08T01:20:57.525582+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.525582+00:00"
   },
   {
-    "id": "48ebd2fa9843",
-    "title": "Manager / Senior Manager - Advisory Services - Government Pricing",
-    "organization": "IntegriChain",
+    "id": "7e3e3bd81b34",
+    "title": "Senior Integration Engineer",
+    "organization": "ÅURA",
     "category": "estagios",
-    "summary": "IntegriChain — exec. Company Description IntegriChain is the data and application backbone for market access departments of Life Sciences manufacturers. We deliver the data, the applications, and the business process inf...",
-    "url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-advisory-services-government-pricing-integrichain-1138651",
+    "summary": "ÅURA — devops. Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality b...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
     "source": "RemoteOK",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1088,42 +1114,16 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:57.041165+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.041165+00:00"
+    "collected_at": "2026-12-08T01:20:57.526469+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.526469+00:00"
   },
   {
-    "id": "963880c62160",
-    "title": "Senior Power Delivery Project Manager",
-    "organization": "AECOM",
+    "id": "935fe40ac8b3",
+    "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+    "organization": "Grafana Labs",
     "category": "estagios",
-    "summary": "AECOM — exec. Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skyline...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-power-delivery-project-manager-aecom-1138649",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:57.041864+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.041864+00:00"
-  },
-  {
-    "id": "0c9c91d103d1",
-    "title": "Solutions Architect, Onchain Compliance - EMEA",
-    "organization": "TRM Labs",
-    "category": "estagios",
-    "summary": "TRM Labs — product. Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illic...",
-    "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647",
+    "summary": "Grafana Labs — programming. Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimi...",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
     "source": "RemoteOK",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1140,16 +1140,16 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:57.043058+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.043058+00:00"
+    "collected_at": "2026-12-08T01:20:57.527548+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.527548+00:00"
   },
   {
-    "id": "36a17fa93574",
-    "title": "Staff Accountant",
-    "organization": "Juniper Square",
+    "id": "eb6c2c35d54d",
+    "title": "Senior Security Engineer AI and Cloud",
+    "organization": "SimSpace Corporation",
     "category": "estagios",
-    "summary": "Juniper Square — finance. About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. Weâr...",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-accountant-juniper-square-1138646",
+    "summary": "SimSpace Corporation — infosec, design, sys admin, technical. The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security: clients must now invest more intelli...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
     "source": "RemoteOK",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1160,22 +1160,22 @@
       "benefits": "Remuneração (ver vaga)"
     },
     "modality": "online",
-    "location": "US Only",
+    "location": "Remoto",
     "scope": "internacional",
     "area": "Desenvolvimento e Tech",
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:57.043914+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.043914+00:00"
+    "collected_at": "2026-12-08T01:20:57.529089+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.529089+00:00"
   },
   {
-    "id": "a1e23eb686ce",
-    "title": "Country Manager, Brazil",
-    "organization": "ClickHouse",
+    "id": "65647b5b7eef",
+    "title": "Software Engineer",
+    "organization": "BHG Financial",
     "category": "estagios",
-    "summary": "ClickHouse — exec. The Role We're hiring a Country Manager to lead and grow our Brazil business. You'll own the country sales strategy and execution, building and developing a high-performing enterprise sales team and tu...",
-    "url": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645",
+    "summary": "BHG Financial — dev, design, c sharp, react. Are you ready to join a growing team that puts a premium on productivity and has an award-winning culture centered around transforming talented employees into effective busine...",
+    "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
     "source": "RemoteOK",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1186,48 +1186,22 @@
       "benefits": "Remuneração (ver vaga)"
     },
     "modality": "online",
-    "location": "Latin America",
+    "location": "Remote, Florida",
     "scope": "internacional",
     "area": "Desenvolvimento e Tech",
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:57.044583+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.044583+00:00"
+    "collected_at": "2026-12-08T01:20:57.529957+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.529957+00:00"
   },
   {
-    "id": "9b7a8fb6059c",
-    "title": "Regional Vice President, Spanish-Speaking Latin America",
-    "organization": "ClickHouse",
+    "id": "068c542e9bf2",
+    "title": "Quality Assurance Engineer (Enterprise Solutions)",
+    "organization": "CFRA Research",
     "category": "estagios",
-    "summary": "ClickHouse — other. The Role Weâre hiring a Regional Vice President to lead and scale our Spanish-speaking Latin America business. Youâll own the regional sales strategy and execution, building and leading a high-per...",
-    "url": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "North America",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:57.045268+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.045268+00:00"
-  },
-  {
-    "id": "c62d5e199264",
-    "title": "Senior GTM Recruiter, APJ",
-    "organization": "ClickHouse",
-    "category": "estagios",
-    "summary": "ClickHouse — exec. The role You will run full-cycle GTM hiring across APJ from Singapore, with Japan as a primary market. The hiring is technical and customer-facing: Solutions Architects and Sales Engineers, technical p...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643",
+    "summary": "CFRA Research — devops. Quality Assurance Engineer will be responsible for planning, developing, and executing tests for CFRAâs enterprise solutions software. The responsibilities include designing and implementing tes...",
+    "url": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
     "source": "RemoteOK",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1244,146 +1218,16 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:57.045753+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.045753+00:00"
+    "collected_at": "2026-12-08T01:20:57.530463+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.530463+00:00"
   },
   {
-    "id": "223c13e8275c",
-    "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-    "organization": "GitLab",
+    "id": "2ab84218ea5d",
+    "title": "Sr. Product Designer",
+    "organization": "Tithely",
     "category": "estagios",
-    "summary": "GitLab — devops. GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and a...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Canada Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:57.046513+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.046513+00:00"
-  },
-  {
-    "id": "2324d29abde6",
-    "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
-    "organization": "GitLab",
-    "category": "estagios",
-    "summary": "GitLab — devops. GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and a...",
-    "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Canada Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:57.047431+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.047431+00:00"
-  },
-  {
-    "id": "2c2479c723b7",
-    "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
-    "organization": "Grafana Labs",
-    "category": "estagios",
-    "summary": "Grafana Labs — programming. Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimi...",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Europe",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:57.048380+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.048380+00:00"
-  },
-  {
-    "id": "2e1333eae59c",
-    "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
-    "organization": "Grafana Labs",
-    "category": "estagios",
-    "summary": "Grafana Labs — programming. Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimi...",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Europe",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:57.049324+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.049324+00:00"
-  },
-  {
-    "id": "4aeafc14e9cc",
-    "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-    "organization": "Grafana Labs",
-    "category": "estagios",
-    "summary": "Grafana Labs — programming. Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimi...",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "UK Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:57.050269+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.050269+00:00"
-  },
-  {
-    "id": "2e7eb0593e8c",
-    "title": "Mainframe Systems Programmer - IMS Physical",
-    "organization": "Ensono",
-    "category": "estagios",
-    "summary": "Ensono — programming. Position SummaryÂ Â Provide premium software support and services to Ensono mainframe clients as they relate to Mainframe IMS systems. Â Â Position reports to Senior Manager - Mainframe Systems Prog...",
-    "url": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636",
+    "summary": "Tithely — design. As a Senior Product Designer , youâll lead design from research through launch, helping turn complex church workflows into clear, connected experiences. Youâll partner with product managers and engi...",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
     "source": "RemoteOK",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1400,16 +1244,42 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:57.051012+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.051012+00:00"
+    "collected_at": "2026-12-08T01:20:57.531049+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.531049+00:00"
   },
   {
-    "id": "ea384cdf17f7",
-    "title": "Senior Staff Technical Program Manager, Observability",
-    "organization": "Cribl",
+    "id": "75b5bcae0fc5",
+    "title": "Data Scientist, Equity Research",
+    "organization": "CFRA Research",
     "category": "estagios",
-    "summary": "Cribl — programming. Join the company thatâs building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the worldâs biggest enterprises, including half of the For...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-technical-program-manager-observability-cribl-1138633",
+    "summary": "CFRA Research — programming. CFRA is looking for a Data Scientist to join our equity research technology team in India. This role sits at the intersection of quantitative finance and data science, applying statistical mo...",
+    "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "Asia",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-08T01:20:57.531485+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.531485+00:00"
+  },
+  {
+    "id": "2570e330d159",
+    "title": "Staff DevOps Engineer",
+    "organization": "ProphetX",
+    "category": "estagios",
+    "summary": "ProphetX — programming. Role Overview Weâre looking for a Staff DevOps Engineer to own the infrastructure, delivery pipelines, and reliability tooling behind our exchange and trading platform. Youâll build and run th...",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
     "source": "RemoteOK",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1426,23 +1296,179 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:57.051523+00:00",
-    "last_verified_at": "2026-12-07T07:08:57.051523+00:00"
+    "collected_at": "2026-12-08T01:20:57.531948+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.531948+00:00"
   },
   {
-    "id": "6594b99c491d",
-    "title": "Everpure: Presales System Engineer, Territory - PACA (Remote: Marseille or Aix-based)",
+    "id": "deb1d1067cc9",
+    "title": "Account Director",
+    "organization": "Gravity Global",
+    "category": "estagios",
+    "summary": "Gravity Global — programming. ð Join Our Global Team Â Â Gravity Global is the worldâs most awarded marketing consultancy specialising in brands operating in complex markets. Led by strategy, innovation, technology,...",
+    "url": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-08T01:20:57.532664+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.532664+00:00"
+  },
+  {
+    "id": "c76d4242f31d",
+    "title": "Implementation Engineer - Contract",
+    "organization": "Intermedia",
+    "category": "estagios",
+    "summary": "Intermedia — programming. Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEO...",
+    "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-08T01:20:57.533318+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.533318+00:00"
+  },
+  {
+    "id": "d0a6168a60c3",
+    "title": "Associate Attorney",
+    "organization": "Meltzer Hellrung LLC",
+    "category": "estagios",
+    "summary": "Meltzer Hellrung LLC — other. Associate Attorney About Meltzer Hellrung We strive to be the ânew generation immigration solutionsâ provider with an innovative spirit to disrupt and constantly improve the immigration ...",
+    "url": "https://remoteOK.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-08T01:20:57.533937+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.533937+00:00"
+  },
+  {
+    "id": "549db896da35",
+    "title": "Billing Specialist",
+    "organization": "Meltzer Hellrung LLC",
+    "category": "estagios",
+    "summary": "Meltzer Hellrung LLC — other. About Meltzer Hellrung We strive to be the ânew generation immigration solutionsâ provider with an innovative spirit to disrupt and constantly improve the immigration process for compani...",
+    "url": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "Asia",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-08T01:20:57.534988+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.534988+00:00"
+  },
+  {
+    "id": "0d02abd1232e",
+    "title": "Full-Cycle Marketing Recruiter (Agency | Remote)",
+    "organization": "ProperExpression",
+    "category": "estagios",
+    "summary": "ProperExpression — exec. Overview Do you love talking to people all day? Do you get a little thrill when the right person says yes? Have you spent 3+ years finding great marketers on LinkedIn, then getting them on the ph...",
+    "url": "https://remoteOK.com/remote-jobs/remote-full-cycle-marketing-recruiter-agency-remote-properexpression-1138663",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "Canada Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-08T01:20:57.535655+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.535655+00:00"
+  },
+  {
+    "id": "0bfac9899dc9",
+    "title": "Director - Product Management",
+    "organization": "WNS Global Services",
+    "category": "estagios",
+    "summary": "WNS Global Services — product. Company Description WNS, part of Capgemini, is an Agentic AI-powered leader in intelligent operations and transformation, serving more than 700 clients across 10 industries, including Banki...",
+    "url": "https://remoteOK.com/remote-jobs/remote-director-product-management-wns-global-services-1138657",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-08T01:20:57.536425+00:00",
+    "last_verified_at": "2026-12-08T01:20:57.536425+00:00"
+  },
+  {
+    "id": "f254faaa686d",
+    "title": "SaniSure: Inside Sales Representative (Remote)",
     "organization": "We Work Remotely",
     "category": "competicoes",
-    "summary": "Headquarters: Remote, France Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Ou...",
-    "url": "https://weworkremotely.com/remote-jobs/everpure-presales-system-engineer-territory-paca-remote-marseille-or-aix-based?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "summary": "Headquarters: URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2d1c054e-0c2d-48d4-b489-4873f0951664 Remote Position: Based in the USA About SaniSure SaniSure is a high-growth multinat...",
+    "url": "https://weworkremotely.com/remote-jobs/sanisure-inside-sales-representative-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
     "source": "We Work Remotely",
     "action_label": "Candidatar-se",
     "eligibility": {
       "summary": "Verifique os critérios no link oficial.",
       "any_university": null,
       "free": null,
-      "remuneration": true,
+      "remuneration": null,
       "benefits": "Ver chamada oficial"
     },
     "modality": "online",
@@ -1452,16 +1478,42 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:59.676453+00:00",
-    "last_verified_at": "2026-12-07T07:08:59.676453+00:00"
+    "collected_at": "2026-12-08T01:21:01.921766+00:00",
+    "last_verified_at": "2026-12-08T01:21:01.921766+00:00"
   },
   {
-    "id": "4f13d5c90321",
-    "title": "GitLab: Enablement Operations Manager",
+    "id": "0a083066c56c",
+    "title": "Coder Technologies Inc.: Enterprise Account Manager (EMEA)",
     "organization": "We Work Remotely",
     "category": "capacitacoes",
-    "summary": "Headquarters: Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and com...",
-    "url": "https://weworkremotely.com/remote-jobs/gitlab-enablement-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "summary": "Headquarters: United Kingdom Coder is looking for an Enterprise Account Manager (EMEA) to grow our diverse customer base. You’ll help bring Coder’s platform to some of the largest companies in the world, who are focused ...",
+    "url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-enterprise-account-manager-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "source": "We Work Remotely",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "online",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Tecnologia",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-08T01:21:01.922565+00:00",
+    "last_verified_at": "2026-12-08T01:21:01.922565+00:00"
+  },
+  {
+    "id": "f045c843249b",
+    "title": "Coder Technologies Inc.: Director of Sales (EMEA)",
+    "organization": "We Work Remotely",
+    "category": "competicoes",
+    "summary": "Headquarters: United Kingdom As the Director of Sales (EMEA), you lead a team focused on winning and expanding Coder’s highest-priority accounts. You are accountable for meeting or exceeding quarterly and annual revenue ...",
+    "url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-director-of-sales-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
     "source": "We Work Remotely",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1478,16 +1530,16 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:59.677734+00:00",
-    "last_verified_at": "2026-12-07T07:08:59.677734+00:00"
+    "collected_at": "2026-12-08T01:21:01.924716+00:00",
+    "last_verified_at": "2026-12-08T01:21:01.924716+00:00"
   },
   {
-    "id": "751486947034",
-    "title": "Everpure: Partner Account Manager, SLED (TOLAM)",
+    "id": "438eff344aa6",
+    "title": "Raya: Senior Backend Engineer, Places",
     "organization": "We Work Remotely",
     "category": "competicoes",
-    "summary": "Headquarters: Remote, Texas Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our...",
-    "url": "https://weworkremotely.com/remote-jobs/everpure-partner-account-manager-sled-tolam?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "summary": "Headquarters: Remote We are seeking a Senior Backend Engineer to join the Places team. Places is a separate consumer product within Raya, and our server team builds and operates the systems behind it in TypeScript and No...",
+    "url": "https://weworkremotely.com/remote-jobs/raya-senior-backend-engineer-places?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
     "source": "We Work Remotely",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1504,16 +1556,16 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:59.678645+00:00",
-    "last_verified_at": "2026-12-07T07:08:59.678645+00:00"
+    "collected_at": "2026-12-08T01:21:01.925383+00:00",
+    "last_verified_at": "2026-12-08T01:21:01.925383+00:00"
   },
   {
-    "id": "c3abbcaa5561",
-    "title": "Instacart: Sales Development Representative II, Local Independent Grocery - Toronto",
+    "id": "248485ea8192",
+    "title": "Dispel: Senior Engineering Manager",
     "organization": "We Work Remotely",
     "category": "competicoes",
-    "summary": "Headquarters: Canada - Remote (ON, AB, BC, or NS Only) We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they ...",
-    "url": "https://weworkremotely.com/remote-jobs/instacart-sales-development-representative-ii-local-independent-grocery-toronto?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "summary": "Headquarters: United States Dispel builds network isolation and access infrastructure for critical industries, where a breach is an operational failure with real-world consequences. Our customers include critical infrast...",
+    "url": "https://weworkremotely.com/remote-jobs/dispel-senior-engineering-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
     "source": "We Work Remotely",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1530,16 +1582,16 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:59.682014+00:00",
-    "last_verified_at": "2026-12-07T07:08:59.682014+00:00"
+    "collected_at": "2026-12-08T01:21:01.926939+00:00",
+    "last_verified_at": "2026-12-08T01:21:01.926939+00:00"
   },
   {
-    "id": "5d6566eca095",
-    "title": "Instacart: Sales Development Representative II, Local Independent Grocery - New York",
+    "id": "ded66d7cdb2f",
+    "title": "Valsoft Corporation: Sales Development Representative",
     "organization": "We Work Remotely",
     "category": "competicoes",
-    "summary": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time...",
-    "url": "https://weworkremotely.com/remote-jobs/instacart-sales-development-representative-ii-local-independent-grocery-new-york?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "summary": "Headquarters: United States About Vocantas&nbsp; Vocantas provides workforce engagement and communication solutions for organizations where responsiveness and reliability are critical. Our platform helps customers improv...",
+    "url": "https://weworkremotely.com/remote-jobs/valsoft-corporation-sales-development-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
     "source": "We Work Remotely",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1556,16 +1608,42 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:59.682733+00:00",
-    "last_verified_at": "2026-12-07T07:08:59.682733+00:00"
+    "collected_at": "2026-12-08T01:21:01.932384+00:00",
+    "last_verified_at": "2026-12-08T01:21:01.932384+00:00"
   },
   {
-    "id": "44db48628501",
-    "title": "Sezzle: Senior Site Reliability Engineer",
+    "id": "aab7413b513d",
+    "title": "M-Files: BDR Manager",
     "organization": "We Work Remotely",
     "category": "competicoes",
-    "summary": "Headquarters: Türkiye, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD)&nbsp; About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shoppi...",
-    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "summary": "Headquarters: Boston, Massachusetts, United States Who We Are M-Files is the leading platform for knowledge work automation. With the M-Files platform, knowledge workers can find information faster, work smarter, and ach...",
+    "url": "https://weworkremotely.com/remote-jobs/m-files-bdr-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "source": "We Work Remotely",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": true,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "online",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Tecnologia",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-08T01:21:01.933300+00:00",
+    "last_verified_at": "2026-12-08T01:21:01.933300+00:00"
+  },
+  {
+    "id": "8a32b83dc520",
+    "title": "Ottimate: Enablement Consultant",
+    "organization": "We Work Remotely",
+    "category": "competicoes",
+    "summary": "Headquarters: United States Location : Remote (USA). Travel up to 25%. Reports To: Team Lead, Enablement About the Role As an Enablement Consultant, you will teach client teams to work in the Ottimate platform as they wo...",
+    "url": "https://weworkremotely.com/remote-jobs/ottimate-enablement-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
     "source": "We Work Remotely",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1582,42 +1660,16 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:59.686340+00:00",
-    "last_verified_at": "2026-12-07T07:08:59.686340+00:00"
+    "collected_at": "2026-12-08T01:21:01.933993+00:00",
+    "last_verified_at": "2026-12-08T01:21:01.933993+00:00"
   },
   {
-    "id": "a560fc344ad6",
-    "title": "Samsara: Enterprise Account Executive - Public Sector, West",
+    "id": "f95e691dfe28",
+    "title": "Ottimate: Implementation Lead",
     "organization": "We Work Remotely",
     "category": "competicoes",
-    "summary": "Headquarters: Remote - AZ; Remote - CA; Remote - CO Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to h...",
-    "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-account-executive-public-sector-west?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-    "source": "We Work Remotely",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Verifique os critérios no link oficial.",
-      "any_university": null,
-      "free": null,
-      "remuneration": true,
-      "benefits": "Ver chamada oficial"
-    },
-    "modality": "online",
-    "location": "Internacional",
-    "scope": "internacional",
-    "area": "Tecnologia",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:59.688588+00:00",
-    "last_verified_at": "2026-12-07T07:08:59.688588+00:00"
-  },
-  {
-    "id": "cca8aecfd18f",
-    "title": "Sezzle: Senior Site Reliability Engineer",
-    "organization": "We Work Remotely",
-    "category": "competicoes",
-    "summary": "Headquarters: Argentina, Remote The salary range for this role is negotiable, the range being $7000 - $12000 per month (Gross in USD)&nbsp; About Sezzle: With a mission to financially empower the next generation, Sezzle ...",
-    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "summary": "Headquarters: United States Location : Remote (USA). Travel up to 25%. Reports To: Manager, Implementation About the Role The Implementation Lead owns each client engagement from kickoff through go-live and transition to...",
+    "url": "https://weworkremotely.com/remote-jobs/ottimate-implementation-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
     "source": "We Work Remotely",
     "action_label": "Candidatar-se",
     "eligibility": {
@@ -1634,48 +1686,22 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:59.689550+00:00",
-    "last_verified_at": "2026-12-07T07:08:59.689550+00:00"
+    "collected_at": "2026-12-08T01:21:01.934814+00:00",
+    "last_verified_at": "2026-12-08T01:21:01.934814+00:00"
   },
   {
-    "id": "666e92b3e4db",
-    "title": "Reddit: Senior Frontend Engineer, Ads Creative",
-    "organization": "We Work Remotely",
-    "category": "capacitacoes",
-    "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit u...",
-    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-    "source": "We Work Remotely",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Verifique os critérios no link oficial.",
-      "any_university": null,
-      "free": null,
-      "remuneration": true,
-      "benefits": "Ver chamada oficial"
-    },
-    "modality": "online",
-    "location": "Internacional",
-    "scope": "internacional",
-    "area": "Tecnologia",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:59.691626+00:00",
-    "last_verified_at": "2026-12-07T07:08:59.691626+00:00"
-  },
-  {
-    "id": "3df622e0fd50",
-    "title": "Cribl: Sales Development Representative, US",
+    "id": "03fcf297baf7",
+    "title": "Ottimate: Payment Operations Team Lead",
     "organization": "We Work Remotely",
     "category": "competicoes",
-    "summary": "Headquarters: Remote - United States Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including hal...",
-    "url": "https://weworkremotely.com/remote-jobs/cribl-sales-development-representative-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "summary": "Headquarters: United States Location: US/Remote About The Role Ottimate is seeking a highly organized and proactive Payment Operations Team Lead to provide day-to-day leadership for the Payment Operations Analyst team. T...",
+    "url": "https://weworkremotely.com/remote-jobs/ottimate-payment-operations-team-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
     "source": "We Work Remotely",
     "action_label": "Candidatar-se",
     "eligibility": {
       "summary": "Verifique os critérios no link oficial.",
       "any_university": null,
-      "free": null,
+      "free": true,
       "remuneration": true,
       "benefits": "Ver chamada oficial"
     },
@@ -1686,33 +1712,7 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-07T07:08:59.693246+00:00",
-    "last_verified_at": "2026-12-07T07:08:59.693246+00:00"
-  },
-  {
-    "id": "286b74ff8c7e",
-    "title": "Upstart: Senior Product Manager",
-    "organization": "We Work Remotely",
-    "category": "competicoes",
-    "summary": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimen...",
-    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "source": "We Work Remotely",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Verifique os critérios no link oficial.",
-      "any_university": null,
-      "free": null,
-      "remuneration": true,
-      "benefits": "Ver chamada oficial"
-    },
-    "modality": "online",
-    "location": "Internacional",
-    "scope": "internacional",
-    "area": "Tecnologia",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-07T07:08:59.698556+00:00",
-    "last_verified_at": "2026-12-07T07:08:59.698556+00:00"
+    "collected_at": "2026-12-08T01:21:01.935636+00:00",
+    "last_verified_at": "2026-12-08T01:21:01.935636+00:00"
   }
 ]
