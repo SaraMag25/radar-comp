@@ -22,8 +22,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-16T23:46:24.949780+00:00",
-    "last_verified_at": "2026-12-16T23:46:24.949780+00:00"
+    "collected_at": "2026-12-17T04:45:54.326532+00:00",
+    "last_verified_at": "2026-12-17T04:45:54.326532+00:00"
   },
   {
     "id": "316c6583a95b",
@@ -48,34 +48,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-16T23:46:24.953554+00:00",
-    "last_verified_at": "2026-12-16T23:46:24.953554+00:00"
-  },
-  {
-    "id": "971ac4cf94fd",
-    "title": "Diplomados e Transferidos [Fortaleza] Seleção 2027.1 para transferência interna e externa e ingresso de pessoa diplomada - Edital nº 35/2026 Edital: 35/2026 - DIREN domain Seleção para: Fortaleza",
-    "organization": "Instituto Federal do Ceará (IFCE)",
-    "category": "editais",
-    "summary": "",
-    "url": "https://ifce.edu.br/campus/fortaleza/estude-no-ifce/fortaleza-selecao-20271-para-transferencia-interna-e-externa-e-ingresso-de-pessoa-diplomada-edital-n-352026/",
-    "source": "IFCE — Portal de Editais",
-    "action_label": "Ver edital",
-    "eligibility": {
-      "summary": "Consulte o edital oficial.",
-      "any_university": null,
-      "free": true,
-      "remuneration": null,
-      "benefits": "Ver edital oficial"
-    },
-    "modality": "não informada",
-    "location": "Ceará, Brasil",
-    "scope": "brasil",
-    "area": "Educação, Pesquisa e Extensão",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "pt",
-    "collected_at": "2026-12-16T23:46:24.953840+00:00",
-    "last_verified_at": "2026-12-16T23:46:24.953840+00:00"
+    "collected_at": "2026-12-17T04:45:54.328552+00:00",
+    "last_verified_at": "2026-12-17T04:45:54.328552+00:00"
   },
   {
     "id": "bbc40f662e09",
@@ -100,8 +74,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-16T23:46:24.954075+00:00",
-    "last_verified_at": "2026-12-16T23:46:24.954075+00:00"
+    "collected_at": "2026-12-17T04:45:54.328782+00:00",
+    "last_verified_at": "2026-12-17T04:45:54.328782+00:00"
   },
   {
     "id": "1b73bf1245cf",
@@ -126,8 +100,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-16T23:46:24.954315+00:00",
-    "last_verified_at": "2026-12-16T23:46:24.954315+00:00"
+    "collected_at": "2026-12-17T04:45:54.328954+00:00",
+    "last_verified_at": "2026-12-17T04:45:54.328954+00:00"
   },
   {
     "id": "59516e8f7f5b",
@@ -152,8 +126,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-16T23:46:24.954711+00:00",
-    "last_verified_at": "2026-12-16T23:46:24.954711+00:00"
+    "collected_at": "2026-12-17T04:45:54.329267+00:00",
+    "last_verified_at": "2026-12-17T04:45:54.329267+00:00"
   },
   {
     "id": "3691ce8f3cef",
@@ -178,8 +152,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-16T23:46:24.955424+00:00",
-    "last_verified_at": "2026-12-16T23:46:24.955424+00:00"
+    "collected_at": "2026-12-17T04:45:54.329862+00:00",
+    "last_verified_at": "2026-12-17T04:45:54.329862+00:00"
   },
   {
     "id": "7d31c1261e00",
@@ -204,8 +178,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-16T23:46:24.955712+00:00",
-    "last_verified_at": "2026-12-16T23:46:24.955712+00:00"
+    "collected_at": "2026-12-17T04:45:54.330088+00:00",
+    "last_verified_at": "2026-12-17T04:45:54.330088+00:00"
   },
   {
     "id": "875d5e81a740",
@@ -230,8 +204,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-16T23:46:24.956328+00:00",
-    "last_verified_at": "2026-12-16T23:46:24.956328+00:00"
+    "collected_at": "2026-12-17T04:45:54.330560+00:00",
+    "last_verified_at": "2026-12-17T04:45:54.330560+00:00"
   },
   {
     "id": "59b6072c5a67",
@@ -256,8 +230,60 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-16T23:46:24.957534+00:00",
-    "last_verified_at": "2026-12-16T23:46:24.957534+00:00"
+    "collected_at": "2026-12-17T04:45:54.331352+00:00",
+    "last_verified_at": "2026-12-17T04:45:54.331352+00:00"
+  },
+  {
+    "id": "175a71c60078",
+    "title": "Cursos Técnicos Processo Seletivo 2027.1 - Cursos Técnicos Multicampi (Subsequentes) Edital: 22/2026 - DI/PROEN/REITORIA domain Seleção para: Acaraú, Aracati, Baturité, Camocim, Canindé, +22 campi",
+    "organization": "Instituto Federal do Ceará (IFCE)",
+    "category": "capacitacoes",
+    "summary": "",
+    "url": "https://ifce.edu.br/campus/reitoria/estude-no-ifce/processo-seletivo-20271-multicampi-subsequentes/",
+    "source": "IFCE — Portal de Editais",
+    "action_label": "Ver edital",
+    "eligibility": {
+      "summary": "Consulte o edital oficial.",
+      "any_university": null,
+      "free": true,
+      "remuneration": null,
+      "benefits": "Ver edital oficial"
+    },
+    "modality": "não informada",
+    "location": "Ceará, Brasil",
+    "scope": "brasil",
+    "area": "Educação, Pesquisa e Extensão",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "pt",
+    "collected_at": "2026-12-17T04:45:54.331577+00:00",
+    "last_verified_at": "2026-12-17T04:45:54.331577+00:00"
+  },
+  {
+    "id": "2d6738aafd01",
+    "title": "Faculdade de Medicina de Bauru da USP abre processo seletivo para residência",
+    "organization": "FAPESP",
+    "category": "estagios",
+    "summary": "Das 77 vagas previstas no edital, 71 são destinadas a 17 programas de áreas básicas e de acesso direto e seis estão distribuídas em três programas que exigem pré-requisito",
+    "url": "https://agencia.fapesp.br/faculdade-de-medicina-de-bauru-da-usp-abre-processo-seletivo-para-residencia/59827",
+    "source": "FAPESP",
+    "action_label": "Ver oportunidade",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "São Paulo, SP",
+    "scope": "brasil",
+    "area": "Pesquisa Científica",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "pt",
+    "collected_at": "2026-12-17T04:45:59.562736+00:00",
+    "last_verified_at": "2026-12-17T04:45:59.562736+00:00"
   },
   {
     "id": "e9a14855afdb",
@@ -282,8 +308,8 @@
     "deadline": "Oct 27 - Dec 22, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.047207+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.047207+00:00"
+    "collected_at": "2026-12-17T04:45:59.750662+00:00",
+    "last_verified_at": "2026-12-17T04:45:59.750662+00:00"
   },
   {
     "id": "4b113a63db84",
@@ -308,8 +334,8 @@
     "deadline": "Nov 11, 2026 - Jan 11, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.047260+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.047260+00:00"
+    "collected_at": "2026-12-17T04:45:59.750708+00:00",
+    "last_verified_at": "2026-12-17T04:45:59.750708+00:00"
   },
   {
     "id": "9af10713428c",
@@ -334,8 +360,8 @@
     "deadline": "Dec 01, 2026 - Jan 25, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.047292+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.047292+00:00"
+    "collected_at": "2026-12-17T04:45:59.750730+00:00",
+    "last_verified_at": "2026-12-17T04:45:59.750730+00:00"
   },
   {
     "id": "074a65c6a224",
@@ -360,8 +386,8 @@
     "deadline": "Nov 17, 2026 - Jan 12, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.047323+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.047323+00:00"
+    "collected_at": "2026-12-17T04:45:59.750755+00:00",
+    "last_verified_at": "2026-12-17T04:45:59.750755+00:00"
   },
   {
     "id": "30cbfe7a508a",
@@ -386,8 +412,8 @@
     "deadline": "Nov 18, 2026 - Feb 01, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.047351+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.047351+00:00"
+    "collected_at": "2026-12-17T04:45:59.750776+00:00",
+    "last_verified_at": "2026-12-17T04:45:59.750776+00:00"
   },
   {
     "id": "dc4a7a9f8460",
@@ -412,8 +438,8 @@
     "deadline": "Oct 20 - Dec 21, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.047378+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.047378+00:00"
+    "collected_at": "2026-12-17T04:45:59.750795+00:00",
+    "last_verified_at": "2026-12-17T04:45:59.750795+00:00"
   },
   {
     "id": "db2ef1d54258",
@@ -438,8 +464,8 @@
     "deadline": "Nov 01 - Dec 26, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.047402+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.047402+00:00"
+    "collected_at": "2026-12-17T04:45:59.750813+00:00",
+    "last_verified_at": "2026-12-17T04:45:59.750813+00:00"
   },
   {
     "id": "659bcdfb08a0",
@@ -464,8 +490,8 @@
     "deadline": "Nov 07 - Dec 25, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.047430+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.047430+00:00"
+    "collected_at": "2026-12-17T04:45:59.750835+00:00",
+    "last_verified_at": "2026-12-17T04:45:59.750835+00:00"
   },
   {
     "id": "579f931cdb89",
@@ -490,8 +516,8 @@
     "deadline": "Jul 16, 2026 - Jan 15, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.047457+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.047457+00:00"
+    "collected_at": "2026-12-17T04:45:59.750856+00:00",
+    "last_verified_at": "2026-12-17T04:45:59.750856+00:00"
   },
   {
     "id": "7f5c209d5aac",
@@ -516,8 +542,8 @@
     "deadline": "29/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.298762+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.298762+00:00"
+    "collected_at": "2026-12-17T04:46:00.014101+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.014101+00:00"
   },
   {
     "id": "5efafc103af1",
@@ -542,8 +568,8 @@
     "deadline": "26/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.298810+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.298810+00:00"
+    "collected_at": "2026-12-17T04:46:00.014138+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.014138+00:00"
   },
   {
     "id": "72c2a43fbfe7",
@@ -568,8 +594,8 @@
     "deadline": "24/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.298834+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.298834+00:00"
+    "collected_at": "2026-12-17T04:46:00.014156+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.014156+00:00"
   },
   {
     "id": "125b608f5a48",
@@ -594,8 +620,8 @@
     "deadline": "22/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.298857+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.298857+00:00"
+    "collected_at": "2026-12-17T04:46:00.014171+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.014171+00:00"
   },
   {
     "id": "a99a30889ccb",
@@ -620,8 +646,8 @@
     "deadline": "22/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.298879+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.298879+00:00"
+    "collected_at": "2026-12-17T04:46:00.014188+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.014188+00:00"
   },
   {
     "id": "e05e9371c95a",
@@ -646,8 +672,8 @@
     "deadline": "22/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.298899+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.298899+00:00"
+    "collected_at": "2026-12-17T04:46:00.014202+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.014202+00:00"
   },
   {
     "id": "9a7263da562d",
@@ -672,8 +698,8 @@
     "deadline": "20/12/2026 09:05 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.298929+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.298929+00:00"
+    "collected_at": "2026-12-17T04:46:00.014220+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.014220+00:00"
   },
   {
     "id": "d2aeb182170b",
@@ -698,8 +724,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.437028+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.437028+00:00"
+    "collected_at": "2026-12-17T04:46:00.176086+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176086+00:00"
   },
   {
     "id": "103be1ade29c",
@@ -724,8 +750,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.437128+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.437128+00:00"
+    "collected_at": "2026-12-17T04:46:00.176169+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176169+00:00"
   },
   {
     "id": "454af099200f",
@@ -750,8 +776,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.437222+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.437222+00:00"
+    "collected_at": "2026-12-17T04:46:00.176243+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176243+00:00"
   },
   {
     "id": "453371101909",
@@ -776,8 +802,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.437310+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.437310+00:00"
+    "collected_at": "2026-12-17T04:46:00.176300+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176300+00:00"
   },
   {
     "id": "db02eb7cab54",
@@ -802,8 +828,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.437400+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.437400+00:00"
+    "collected_at": "2026-12-17T04:46:00.176367+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176367+00:00"
   },
   {
     "id": "1e21b1ce7794",
@@ -828,8 +854,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.437485+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.437485+00:00"
+    "collected_at": "2026-12-17T04:46:00.176432+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176432+00:00"
   },
   {
     "id": "2d57d367060c",
@@ -854,8 +880,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.437575+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.437575+00:00"
+    "collected_at": "2026-12-17T04:46:00.176502+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176502+00:00"
   },
   {
     "id": "1e1636ec5153",
@@ -880,8 +906,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.437670+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.437670+00:00"
+    "collected_at": "2026-12-17T04:46:00.176573+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176573+00:00"
   },
   {
     "id": "06052ef31ad2",
@@ -906,8 +932,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.437747+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.437747+00:00"
+    "collected_at": "2026-12-17T04:46:00.176631+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176631+00:00"
   },
   {
     "id": "c44f54057f0c",
@@ -932,8 +958,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.437838+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.437838+00:00"
+    "collected_at": "2026-12-17T04:46:00.176699+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176699+00:00"
   },
   {
     "id": "3462cba5027c",
@@ -958,8 +984,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.437911+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.437911+00:00"
+    "collected_at": "2026-12-17T04:46:00.176755+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176755+00:00"
   },
   {
     "id": "6d79e2e11c14",
@@ -984,8 +1010,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.437990+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.437990+00:00"
+    "collected_at": "2026-12-17T04:46:00.176814+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176814+00:00"
   },
   {
     "id": "85699fdbe08f",
@@ -1010,8 +1036,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.438095+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.438095+00:00"
+    "collected_at": "2026-12-17T04:46:00.176896+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176896+00:00"
   },
   {
     "id": "fa2fa876aad3",
@@ -1036,8 +1062,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.438168+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.438168+00:00"
+    "collected_at": "2026-12-17T04:46:00.176951+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.176951+00:00"
   },
   {
     "id": "b26a3010d429",
@@ -1062,8 +1088,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:31.438323+00:00",
-    "last_verified_at": "2026-12-16T23:46:31.438323+00:00"
+    "collected_at": "2026-12-17T04:46:00.177012+00:00",
+    "last_verified_at": "2026-12-17T04:46:00.177012+00:00"
   },
   {
     "id": "85b6192db757",
@@ -1088,8 +1114,216 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-16T23:46:32.992559+00:00",
-    "last_verified_at": "2026-12-16T23:46:32.992559+00:00"
+    "collected_at": "2026-12-17T04:46:01.720088+00:00",
+    "last_verified_at": "2026-12-17T04:46:01.720088+00:00"
+  },
+  {
+    "id": "f4eef9ccc553",
+    "title": "Territory Sales Specialist - CNS - San Antonio/Austin",
+    "organization": "EVERSANA",
+    "category": "estagios",
+    "summary": "EVERSANA — sales. Company Description At EVERSANA, we are proud to be a Great Place to Work across the globe. Weâre fueled by our vision to create a healthier world. How? Our global team of more than 6,000 employees is...",
+    "url": "https://remoteOK.com/remote-jobs/remote-territory-sales-specialist-cns-san-antonio-austin-eversana-1139029",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-17T04:46:02.160796+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.160796+00:00"
+  },
+  {
+    "id": "fd7ef3174971",
+    "title": "Senior Sales Engineer - Atlanta, GA",
+    "organization": "Saviynt",
+    "category": "estagios",
+    "summary": "Saviynt — sales. Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their di...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-17T04:46:02.161394+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.161394+00:00"
+  },
+  {
+    "id": "0a9d3a126375",
+    "title": "Product Marketing Manager (B2B)",
+    "organization": "Salsify",
+    "category": "estagios",
+    "summary": "Salsify — marketing. Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distribu...",
+    "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-17T04:46:02.162464+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.162464+00:00"
+  },
+  {
+    "id": "195024f28831",
+    "title": "Account Executive, Executive (San Diego)",
+    "organization": "Everpure",
+    "category": "estagios",
+    "summary": "Everpure — sales. Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic...",
+    "url": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-17T04:46:02.163034+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.163034+00:00"
+  },
+  {
+    "id": "701184536e30",
+    "title": "Senior Sales Engineer - Ohio",
+    "organization": "Saviynt",
+    "category": "estagios",
+    "summary": "Saviynt — sales. Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their di...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-17T04:46:02.163602+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.163602+00:00"
+  },
+  {
+    "id": "e224b4dd87ae",
+    "title": "Customer Marketing Lead",
+    "organization": "Lyra Health",
+    "category": "estagios",
+    "summary": "Lyra Health — customer support. About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 milli...",
+    "url": "https://remoteOK.com/remote-jobs/remote-customer-marketing-lead-lyra-health-1139019",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-17T04:46:02.164313+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.164313+00:00"
+  },
+  {
+    "id": "f9ccab1ac16d",
+    "title": "Scheduling Coordinator",
+    "organization": "Magnals",
+    "category": "estagios",
+    "summary": "Magnals — other. Position Magna Legal Services is seeking a reliable, detail-oriented Scheduling Coordinator to support our legal services team. In this role, youâll coordinate scheduling for court reporters, legal vid...",
+    "url": "https://remoteOK.com/remote-jobs/remote-scheduling-coordinator-magnals-1139018",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-17T04:46:02.164514+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.164514+00:00"
+  },
+  {
+    "id": "bfac8cc98fe0",
+    "title": "Referral Operations Representative (Bilingual - Spanish)",
+    "organization": "Foodsmart",
+    "category": "estagios",
+    "summary": "Foodsmart — other. About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combine...",
+    "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-17T04:46:02.165089+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.165089+00:00"
   },
   {
     "id": "f3a211758145",
@@ -1114,8 +1348,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:33.687034+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.687034+00:00"
+    "collected_at": "2026-12-17T04:46:02.165223+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.165223+00:00"
   },
   {
     "id": "4ae1f1e5ab6e",
@@ -1140,8 +1374,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:33.687965+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.687965+00:00"
+    "collected_at": "2026-12-17T04:46:02.165860+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.165860+00:00"
   },
   {
     "id": "c8baa19f8b3d",
@@ -1166,8 +1400,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:33.689514+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.689514+00:00"
+    "collected_at": "2026-12-17T04:46:02.166994+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.166994+00:00"
   },
   {
     "id": "a35ccc6c77e8",
@@ -1192,8 +1426,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:33.690262+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.690262+00:00"
+    "collected_at": "2026-12-17T04:46:02.167534+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.167534+00:00"
   },
   {
     "id": "49083be8b762",
@@ -1218,8 +1452,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:33.691140+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.691140+00:00"
+    "collected_at": "2026-12-17T04:46:02.168156+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.168156+00:00"
   },
   {
     "id": "5f395b6356a1",
@@ -1244,242 +1478,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:33.691901+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.691901+00:00"
-  },
-  {
-    "id": "1007062a41da",
-    "title": "Financial Translator (English-Spanish)",
-    "organization": "TransPerfect",
-    "category": "estagios",
-    "summary": "TransPerfect — finance. Financial Translator (English â Spanish) Location: Puerto Rico (Fully Remote) We are seeking a detail-oriented Financial Translator to provide accurate and high-quality English-to-Spanish and Sp...",
-    "url": "https://remoteOK.com/remote-jobs/remote-financial-translator-english-spanish-transperfect-1139003",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-16T23:46:33.692136+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.692136+00:00"
-  },
-  {
-    "id": "22cd975f896e",
-    "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales |",
-    "organization": "BrowserStack",
-    "category": "estagios",
-    "summary": "BrowserStack — programming. Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Asia",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-16T23:46:33.692984+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.692984+00:00"
-  },
-  {
-    "id": "d07823295f6e",
-    "title": "Talent Acquisition Consultant",
-    "organization": "BrowserStack",
-    "category": "estagios",
-    "summary": "BrowserStack — programming. Who are we and what do we do? BrowserStack is the world's leading software testing platform powering over two million tests every day across 22 global data centers. BrowserStack's products hel...",
-    "url": "https://remoteOK.com/remote-jobs/remote-talent-acquisition-consultant-browserstack-1138994",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Asia",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-16T23:46:33.693513+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.693513+00:00"
-  },
-  {
-    "id": "af2779bf8eff",
-    "title": "Senior Applied Research Scientist â Computational Geometry and Meshing",
-    "organization": "NVIDIA",
-    "category": "estagios",
-    "summary": "NVIDIA — programming. Industrial simulation depends on turning product and device geometry into valid, efficient discretizations. This role will advance computational geometry, meshing, simulation-ready representations, ...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-16T23:46:33.694100+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.694100+00:00"
-  },
-  {
-    "id": "cc9843e85b73",
-    "title": "Senior Reliability Engineer, DGX Cloud",
-    "organization": "NVIDIA",
-    "category": "estagios",
-    "summary": "NVIDIA — programming. Be a member of NVIDIA dedicated to DGX Cloud's approach to reliability and incident management. We are looking for engineers with a strong background in incident management fundamentals who are inte...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-16T23:46:33.694743+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.694743+00:00"
-  },
-  {
-    "id": "fce011951cfd",
-    "title": "Senior Forward Deployed Engineer, Post-Training",
-    "organization": "NVIDIA",
-    "category": "estagios",
-    "summary": "NVIDIA — programming. Do you want to help the world build custom AI? We're hiring a Senior Forward Deployed Engineer to drive technical engagement with partners and customers across NVIDIA's open model portfolio, includi...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "UK Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-16T23:46:33.695455+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.695455+00:00"
-  },
-  {
-    "id": "37ae37532a00",
-    "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
-    "organization": "BrowserStack",
-    "category": "estagios",
-    "summary": "BrowserStack — programming. Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto...",
-    "url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Asia",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-16T23:46:33.696442+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.696442+00:00"
-  },
-  {
-    "id": "b76f1964631e",
-    "title": "Enterprise Account Executive - Major Accounts, Minnesota",
-    "organization": "Darktrace",
-    "category": "estagios",
-    "summary": "Darktrace — sales. Darktrace is a global leader in AI-driven cybersecurity, helping organizations stay ahead of evolving threats every day. Darktrace was built on a genuinely differentiated idea: that Adaptive AI could d...",
-    "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-major-accounts-minnesota-darktrace-1138987",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-16T23:46:33.697129+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.697129+00:00"
-  },
-  {
-    "id": "035e8eac172e",
-    "title": "Product Marketing Operations Director",
-    "organization": "Workiva",
-    "category": "estagios",
-    "summary": "Workiva — marketing. We are seeking a highly organized, strategic, and execution-oriented Product Marketing Operations Director to serve as a strategic partner and operational right hand to the SVP of Product Marketing a...",
-    "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-16T23:46:33.698016+00:00",
-    "last_verified_at": "2026-12-16T23:46:33.698016+00:00"
+    "collected_at": "2026-12-17T04:46:02.168699+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.168699+00:00"
   },
   {
     "id": "3dc5149721ac",
@@ -1504,8 +1504,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:34.184548+00:00",
-    "last_verified_at": "2026-12-16T23:46:34.184548+00:00"
+    "collected_at": "2026-12-17T04:46:02.895248+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.895248+00:00"
   },
   {
     "id": "14614aaded16",
@@ -1530,8 +1530,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:34.191896+00:00",
-    "last_verified_at": "2026-12-16T23:46:34.191896+00:00"
+    "collected_at": "2026-12-17T04:46:02.901453+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.901453+00:00"
   },
   {
     "id": "ab9646b8882b",
@@ -1556,8 +1556,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:34.195771+00:00",
-    "last_verified_at": "2026-12-16T23:46:34.195771+00:00"
+    "collected_at": "2026-12-17T04:46:02.904717+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.904717+00:00"
   },
   {
     "id": "719b8aeb1710",
@@ -1582,8 +1582,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:34.201262+00:00",
-    "last_verified_at": "2026-12-16T23:46:34.201262+00:00"
+    "collected_at": "2026-12-17T04:46:02.909671+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.909671+00:00"
   },
   {
     "id": "126f32fcf666",
@@ -1608,7 +1608,7 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-16T23:46:34.202068+00:00",
-    "last_verified_at": "2026-12-16T23:46:34.202068+00:00"
+    "collected_at": "2026-12-17T04:46:02.910343+00:00",
+    "last_verified_at": "2026-12-17T04:46:02.910343+00:00"
   }
 ]
