@@ -22,8 +22,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T11:31:55.285901+00:00",
-    "last_verified_at": "2026-12-19T11:31:55.285901+00:00"
+    "collected_at": "2026-12-19T16:33:57.452377+00:00",
+    "last_verified_at": "2026-12-19T16:33:57.452377+00:00"
   },
   {
     "id": "bbc40f662e09",
@@ -48,8 +48,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T11:31:55.288299+00:00",
-    "last_verified_at": "2026-12-19T11:31:55.288299+00:00"
+    "collected_at": "2026-12-19T16:33:57.454901+00:00",
+    "last_verified_at": "2026-12-19T16:33:57.454901+00:00"
   },
   {
     "id": "3691ce8f3cef",
@@ -74,8 +74,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T11:31:55.289103+00:00",
-    "last_verified_at": "2026-12-19T11:31:55.289103+00:00"
+    "collected_at": "2026-12-19T16:33:57.455762+00:00",
+    "last_verified_at": "2026-12-19T16:33:57.455762+00:00"
   },
   {
     "id": "7d31c1261e00",
@@ -100,8 +100,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T11:31:55.289529+00:00",
-    "last_verified_at": "2026-12-19T11:31:55.289529+00:00"
+    "collected_at": "2026-12-19T16:33:57.456213+00:00",
+    "last_verified_at": "2026-12-19T16:33:57.456213+00:00"
   },
   {
     "id": "875d5e81a740",
@@ -126,8 +126,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T11:31:55.289948+00:00",
-    "last_verified_at": "2026-12-19T11:31:55.289948+00:00"
+    "collected_at": "2026-12-19T16:33:57.456698+00:00",
+    "last_verified_at": "2026-12-19T16:33:57.456698+00:00"
   },
   {
     "id": "59b6072c5a67",
@@ -152,8 +152,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T11:31:55.290580+00:00",
-    "last_verified_at": "2026-12-19T11:31:55.290580+00:00"
+    "collected_at": "2026-12-19T16:33:57.457374+00:00",
+    "last_verified_at": "2026-12-19T16:33:57.457374+00:00"
   },
   {
     "id": "175a71c60078",
@@ -178,8 +178,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T11:31:55.290841+00:00",
-    "last_verified_at": "2026-12-19T11:31:55.290841+00:00"
+    "collected_at": "2026-12-19T16:33:57.457665+00:00",
+    "last_verified_at": "2026-12-19T16:33:57.457665+00:00"
   },
   {
     "id": "19bd4c5911fb",
@@ -204,8 +204,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T11:31:55.291104+00:00",
-    "last_verified_at": "2026-12-19T11:31:55.291104+00:00"
+    "collected_at": "2026-12-19T16:33:57.457945+00:00",
+    "last_verified_at": "2026-12-19T16:33:57.457945+00:00"
   },
   {
     "id": "e9a14855afdb",
@@ -230,8 +230,8 @@
     "deadline": "Oct 27 - Dec 22, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:01.914972+00:00",
-    "last_verified_at": "2026-12-19T11:32:01.914972+00:00"
+    "collected_at": "2026-12-19T16:34:04.115843+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.115843+00:00"
   },
   {
     "id": "4b113a63db84",
@@ -256,8 +256,8 @@
     "deadline": "Nov 11, 2026 - Jan 11, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:01.915038+00:00",
-    "last_verified_at": "2026-12-19T11:32:01.915038+00:00"
+    "collected_at": "2026-12-19T16:34:04.115894+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.115894+00:00"
   },
   {
     "id": "9af10713428c",
@@ -282,8 +282,8 @@
     "deadline": "Dec 01, 2026 - Jan 25, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:01.915070+00:00",
-    "last_verified_at": "2026-12-19T11:32:01.915070+00:00"
+    "collected_at": "2026-12-19T16:34:04.115925+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.115925+00:00"
   },
   {
     "id": "074a65c6a224",
@@ -308,8 +308,34 @@
     "deadline": "Nov 17, 2026 - Jan 12, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:01.915104+00:00",
-    "last_verified_at": "2026-12-19T11:32:01.915104+00:00"
+    "collected_at": "2026-12-19T16:34:04.115956+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.115956+00:00"
+  },
+  {
+    "id": "57a841d5c236",
+    "title": "Cosmo Hacks 2026",
+    "organization": "Cosmo Hacks",
+    "category": "hackathons",
+    "summary": "Hackathon aberto (Online). Temas: Beginner Friendly, Open Ended, Education.",
+    "url": "https://cosmohacks.devpost.com/",
+    "source": "Devpost",
+    "action_label": "Inscrever-se",
+    "eligibility": {
+      "summary": "Aberto ao público (verifique regras no link oficial).",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "$ 705"
+    },
+    "modality": "online",
+    "location": "Online",
+    "scope": "internacional",
+    "area": "Tecnologia e Inovação",
+    "deadline": "Dec 19, 2026 - Jan 18, 2027",
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-19T16:34:04.115981+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.115981+00:00"
   },
   {
     "id": "30cbfe7a508a",
@@ -334,8 +360,8 @@
     "deadline": "Nov 18, 2026 - Feb 01, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:01.915136+00:00",
-    "last_verified_at": "2026-12-19T11:32:01.915136+00:00"
+    "collected_at": "2026-12-19T16:34:04.116009+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.116009+00:00"
   },
   {
     "id": "dc4a7a9f8460",
@@ -360,8 +386,8 @@
     "deadline": "Oct 20 - Dec 21, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:01.915165+00:00",
-    "last_verified_at": "2026-12-19T11:32:01.915165+00:00"
+    "collected_at": "2026-12-19T16:34:04.116034+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.116034+00:00"
   },
   {
     "id": "db2ef1d54258",
@@ -386,8 +412,8 @@
     "deadline": "Nov 01 - Dec 26, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:01.915193+00:00",
-    "last_verified_at": "2026-12-19T11:32:01.915193+00:00"
+    "collected_at": "2026-12-19T16:34:04.116062+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.116062+00:00"
   },
   {
     "id": "659bcdfb08a0",
@@ -412,34 +438,8 @@
     "deadline": "Nov 07 - Dec 25, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:01.915225+00:00",
-    "last_verified_at": "2026-12-19T11:32:01.915225+00:00"
-  },
-  {
-    "id": "579f931cdb89",
-    "title": "Code for Humanity",
-    "organization": "nill",
-    "category": "hackathons",
-    "summary": "Hackathon aberto (Online). Temas: Education, Machine Learning/AI, Web.",
-    "url": "https://code-for-humanity.devpost.com/",
-    "source": "Devpost",
-    "action_label": "Inscrever-se",
-    "eligibility": {
-      "summary": "Aberto ao público (verifique regras no link oficial).",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "$ 0"
-    },
-    "modality": "online",
-    "location": "Online",
-    "scope": "internacional",
-    "area": "Tecnologia e Inovação",
-    "deadline": "Jul 16, 2026 - Jan 15, 2027",
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-19T11:32:01.915255+00:00",
-    "last_verified_at": "2026-12-19T11:32:01.915255+00:00"
+    "collected_at": "2026-12-19T16:34:04.116087+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.116087+00:00"
   },
   {
     "id": "4c5875d54891",
@@ -464,8 +464,8 @@
     "deadline": "07/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.300888+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.300888+00:00"
+    "collected_at": "2026-12-19T16:34:04.695509+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.695509+00:00"
   },
   {
     "id": "5bb8577e6e44",
@@ -490,8 +490,8 @@
     "deadline": "05/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.300937+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.300937+00:00"
+    "collected_at": "2026-12-19T16:34:04.695550+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.695550+00:00"
   },
   {
     "id": "7f5c209d5aac",
@@ -516,8 +516,8 @@
     "deadline": "29/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.300958+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.300958+00:00"
+    "collected_at": "2026-12-19T16:34:04.695574+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.695574+00:00"
   },
   {
     "id": "5efafc103af1",
@@ -542,8 +542,8 @@
     "deadline": "26/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.300979+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.300979+00:00"
+    "collected_at": "2026-12-19T16:34:04.695597+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.695597+00:00"
   },
   {
     "id": "72c2a43fbfe7",
@@ -568,8 +568,8 @@
     "deadline": "24/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.301002+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.301002+00:00"
+    "collected_at": "2026-12-19T16:34:04.695617+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.695617+00:00"
   },
   {
     "id": "125b608f5a48",
@@ -594,8 +594,8 @@
     "deadline": "22/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.301019+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.301019+00:00"
+    "collected_at": "2026-12-19T16:34:04.695636+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.695636+00:00"
   },
   {
     "id": "a99a30889ccb",
@@ -620,8 +620,8 @@
     "deadline": "22/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.301037+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.301037+00:00"
+    "collected_at": "2026-12-19T16:34:04.695656+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.695656+00:00"
   },
   {
     "id": "e05e9371c95a",
@@ -646,8 +646,8 @@
     "deadline": "22/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.301059+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.301059+00:00"
+    "collected_at": "2026-12-19T16:34:04.695683+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.695683+00:00"
   },
   {
     "id": "9a7263da562d",
@@ -672,8 +672,8 @@
     "deadline": "20/12/2026 09:05 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.301085+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.301085+00:00"
+    "collected_at": "2026-12-19T16:34:04.695712+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.695712+00:00"
   },
   {
     "id": "bde9b8e586ef",
@@ -698,8 +698,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.572046+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.572046+00:00"
+    "collected_at": "2026-12-19T16:34:04.990896+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.990896+00:00"
   },
   {
     "id": "20bd0edde504",
@@ -724,8 +724,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.572170+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.572170+00:00"
+    "collected_at": "2026-12-19T16:34:04.991015+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.991015+00:00"
   },
   {
     "id": "d2aeb182170b",
@@ -750,8 +750,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.572245+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.572245+00:00"
+    "collected_at": "2026-12-19T16:34:04.991097+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.991097+00:00"
   },
   {
     "id": "103be1ade29c",
@@ -776,8 +776,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.572313+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.572313+00:00"
+    "collected_at": "2026-12-19T16:34:04.991171+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.991171+00:00"
   },
   {
     "id": "454af099200f",
@@ -802,8 +802,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.572381+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.572381+00:00"
+    "collected_at": "2026-12-19T16:34:04.991246+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.991246+00:00"
   },
   {
     "id": "453371101909",
@@ -828,8 +828,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.572449+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.572449+00:00"
+    "collected_at": "2026-12-19T16:34:04.991320+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.991320+00:00"
   },
   {
     "id": "db02eb7cab54",
@@ -854,8 +854,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.572529+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.572529+00:00"
+    "collected_at": "2026-12-19T16:34:04.991423+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.991423+00:00"
   },
   {
     "id": "1e21b1ce7794",
@@ -880,8 +880,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.572608+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.572608+00:00"
+    "collected_at": "2026-12-19T16:34:04.991514+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.991514+00:00"
   },
   {
     "id": "2d57d367060c",
@@ -906,8 +906,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.572692+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.572692+00:00"
+    "collected_at": "2026-12-19T16:34:04.991608+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.991608+00:00"
   },
   {
     "id": "1e1636ec5153",
@@ -932,8 +932,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.572778+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.572778+00:00"
+    "collected_at": "2026-12-19T16:34:04.991700+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.991700+00:00"
   },
   {
     "id": "06052ef31ad2",
@@ -958,8 +958,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.572860+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.572860+00:00"
+    "collected_at": "2026-12-19T16:34:04.991777+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.991777+00:00"
   },
   {
     "id": "c44f54057f0c",
@@ -984,8 +984,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.572945+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.572945+00:00"
+    "collected_at": "2026-12-19T16:34:04.991867+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.991867+00:00"
   },
   {
     "id": "3462cba5027c",
@@ -1010,8 +1010,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.573013+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.573013+00:00"
+    "collected_at": "2026-12-19T16:34:04.991939+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.991939+00:00"
   },
   {
     "id": "6d79e2e11c14",
@@ -1036,8 +1036,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.573087+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.573087+00:00"
+    "collected_at": "2026-12-19T16:34:04.992017+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.992017+00:00"
   },
   {
     "id": "85699fdbe08f",
@@ -1062,8 +1062,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:02.573187+00:00",
-    "last_verified_at": "2026-12-19T11:32:02.573187+00:00"
+    "collected_at": "2026-12-19T16:34:04.992121+00:00",
+    "last_verified_at": "2026-12-19T16:34:04.992121+00:00"
   },
   {
     "id": "85b6192db757",
@@ -1088,8 +1088,216 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T11:32:04.476214+00:00",
-    "last_verified_at": "2026-12-19T11:32:04.476214+00:00"
+    "collected_at": "2026-12-19T16:34:06.786918+00:00",
+    "last_verified_at": "2026-12-19T16:34:06.786918+00:00"
+  },
+  {
+    "id": "ffd577020613",
+    "title": "Enterprise Account Executive",
+    "organization": "Zoom",
+    "category": "estagios",
+    "summary": "Zoom — sales. Job Profile Purpose This job drives revenue growth through consultative selling and strategic engagement with sophisticated upmarket technology customers. It develops comprehensive account strategies while ...",
+    "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-19T16:34:07.457020+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.457020+00:00"
+  },
+  {
+    "id": "8fe041177c43",
+    "title": "Sr. Corporate Account Executive (Remote, NZD)",
+    "organization": "CrowdStrike",
+    "category": "estagios",
+    "summary": "CrowdStrike — sales. As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop bre...",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-corporate-account-executive-remote-nzd-crowdstrike-1139238",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "Oceania",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-19T16:34:07.457955+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.457955+00:00"
+  },
+  {
+    "id": "a4ba8154a053",
+    "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+    "organization": "CrowdStrike",
+    "category": "estagios",
+    "summary": "CrowdStrike — programming. As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to st...",
+    "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-19T16:34:07.459043+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.459043+00:00"
+  },
+  {
+    "id": "68ba8e433eac",
+    "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+    "organization": "Motorola Solutions",
+    "category": "estagios",
+    "summary": "Motorola Solutions — programming. Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people saf...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "Latin America",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-19T16:34:07.459768+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.459768+00:00"
+  },
+  {
+    "id": "1f286ca3f697",
+    "title": "Strategist, Customer Advocacy Programs",
+    "organization": "Zoom",
+    "category": "estagios",
+    "summary": "Zoom — programming. What You Can Expect As Strategist, Customer Advocacy Programs, you will lead Zoom's end-to-end customer reviews strategy across Gartner Peer Insights, TrustRadius, and G2, building a sustainable, alwa...",
+    "url": "https://remoteOK.com/remote-jobs/remote-strategist-customer-advocacy-programs-zoom-1139235",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-19T16:34:07.460801+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.460801+00:00"
+  },
+  {
+    "id": "021f04ae1e95",
+    "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+    "organization": "BrowserStack",
+    "category": "estagios",
+    "summary": "BrowserStack — programming. Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto...",
+    "url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "Asia",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-19T16:34:07.461489+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.461489+00:00"
+  },
+  {
+    "id": "fc0b8d6aa054",
+    "title": "Developer Relations Manager - WDK",
+    "organization": "Tether Operations Limited",
+    "category": "estagios",
+    "summary": "Tether Operations Limited — programming. Join Tether and Shape the Future of Digital Finance At Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions emp...",
+    "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "UK Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-19T16:34:07.463002+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.463002+00:00"
+  },
+  {
+    "id": "9cde258f6b20",
+    "title": "Senior Engineer - Managed Services - Mainframe z/OS ISV",
+    "organization": "CDW",
+    "category": "estagios",
+    "summary": "CDW — programming. The primary purpose of this particular position is z/OS operating system installation and customization using the IBM ServerPac for z/OS process program. This position will apply operating system and p...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-19T16:34:07.464304+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.464304+00:00"
   },
   {
     "id": "0c065cddddfd",
@@ -1114,8 +1322,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:05.376859+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.376859+00:00"
+    "collected_at": "2026-12-19T16:34:07.465166+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.465166+00:00"
   },
   {
     "id": "77eaae05bf8c",
@@ -1140,8 +1348,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:05.377541+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.377541+00:00"
+    "collected_at": "2026-12-19T16:34:07.465894+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.465894+00:00"
   },
   {
     "id": "3d99fe829eea",
@@ -1166,8 +1374,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:05.378334+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.378334+00:00"
+    "collected_at": "2026-12-19T16:34:07.466744+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.466744+00:00"
   },
   {
     "id": "87e5e598a9d7",
@@ -1192,8 +1400,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:05.379340+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.379340+00:00"
+    "collected_at": "2026-12-19T16:34:07.467848+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.467848+00:00"
   },
   {
     "id": "4296c7a0cc78",
@@ -1218,8 +1426,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:05.380384+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.380384+00:00"
+    "collected_at": "2026-12-19T16:34:07.468997+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.468997+00:00"
   },
   {
     "id": "7c5642021b16",
@@ -1244,8 +1452,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:05.381035+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.381035+00:00"
+    "collected_at": "2026-12-19T16:34:07.469720+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.469720+00:00"
   },
   {
     "id": "9ebc22811d31",
@@ -1270,216 +1478,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:05.381697+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.381697+00:00"
-  },
-  {
-    "id": "da0fc3bf4b24",
-    "title": "Project Manager - Business Strategy (CONTRACT)",
-    "organization": "Intermedia",
-    "category": "estagios",
-    "summary": "Intermedia — exec. Project Manager - ALSO Intermedia Remote, United StatesÂ Full Time Contractor - 40 hours per week 6 months starting contract upto 12 months About Intermedia Are you looking for a company where YOUR VOI...",
-    "url": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-19T11:32:05.382497+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.382497+00:00"
-  },
-  {
-    "id": "0c601e2f5ff5",
-    "title": "Licensing Coordinator (Contractor)",
-    "organization": "Duolingo",
-    "category": "estagios",
-    "summary": "Duolingo — sales. Our mission at Duolingo is to develop the best education in the world and make it universally available. But weâve got more left to do â and that's where you come in! Role summary The Licensing Coor...",
-    "url": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Worldwide",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-19T11:32:05.382977+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.382977+00:00"
-  },
-  {
-    "id": "272e1bcdd139",
-    "title": "Senior Manager, AI-Enabled Operations",
-    "organization": "Tilt",
-    "category": "estagios",
-    "summary": "Tilt — programming. Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-t...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-19T11:32:05.383943+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.383943+00:00"
-  },
-  {
-    "id": "0469bdf81bdd",
-    "title": "Solutions Architect - United Kingdom",
-    "organization": "ClickHouse",
-    "category": "estagios",
-    "summary": "ClickHouse — customer support. ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence ...",
-    "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "UK Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-19T11:32:05.384387+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.384387+00:00"
-  },
-  {
-    "id": "bc96755faafe",
-    "title": "Commercial Solutions Architect - United Kingdom",
-    "organization": "ClickHouse",
-    "category": "estagios",
-    "summary": "ClickHouse — customer support. ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence ...",
-    "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "UK Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-19T11:32:05.384840+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.384840+00:00"
-  },
-  {
-    "id": "37003eae9876",
-    "title": "Solutions Architect - Sweden",
-    "organization": "ClickHouse",
-    "category": "estagios",
-    "summary": "ClickHouse — customer support. ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence ...",
-    "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Europe",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-19T11:32:05.385277+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.385277+00:00"
-  },
-  {
-    "id": "4ee1013ad5b5",
-    "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-    "organization": "GitLab",
-    "category": "estagios",
-    "summary": "GitLab — programming. GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, ...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "EMEA",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-19T11:32:05.386251+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.386251+00:00"
-  },
-  {
-    "id": "c0b2162a0715",
-    "title": "Engineering Manager, Architecture Engineering",
-    "organization": "GitLab",
-    "category": "estagios",
-    "summary": "GitLab — programming. GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, ...",
-    "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "UK Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-19T11:32:05.386956+00:00",
-    "last_verified_at": "2026-12-19T11:32:05.386956+00:00"
+    "collected_at": "2026-12-19T16:34:07.470468+00:00",
+    "last_verified_at": "2026-12-19T16:34:07.470468+00:00"
   },
   {
     "id": "608e2fe36b0b",
@@ -1504,8 +1504,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:08.781208+00:00",
-    "last_verified_at": "2026-12-19T11:32:08.781208+00:00"
+    "collected_at": "2026-12-19T16:34:09.438120+00:00",
+    "last_verified_at": "2026-12-19T16:34:09.438120+00:00"
   },
   {
     "id": "14614aaded16",
@@ -1530,8 +1530,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:08.787386+00:00",
-    "last_verified_at": "2026-12-19T11:32:08.787386+00:00"
+    "collected_at": "2026-12-19T16:34:09.444570+00:00",
+    "last_verified_at": "2026-12-19T16:34:09.444570+00:00"
   },
   {
     "id": "ab9646b8882b",
@@ -1556,7 +1556,7 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T11:32:08.791426+00:00",
-    "last_verified_at": "2026-12-19T11:32:08.791426+00:00"
+    "collected_at": "2026-12-19T16:34:09.448864+00:00",
+    "last_verified_at": "2026-12-19T16:34:09.448864+00:00"
   }
 ]
