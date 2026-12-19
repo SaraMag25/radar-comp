@@ -22,8 +22,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T16:33:57.452377+00:00",
-    "last_verified_at": "2026-12-19T16:33:57.452377+00:00"
+    "collected_at": "2026-12-19T20:54:16.067308+00:00",
+    "last_verified_at": "2026-12-19T20:54:16.067308+00:00"
   },
   {
     "id": "bbc40f662e09",
@@ -48,8 +48,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T16:33:57.454901+00:00",
-    "last_verified_at": "2026-12-19T16:33:57.454901+00:00"
+    "collected_at": "2026-12-19T20:54:16.069695+00:00",
+    "last_verified_at": "2026-12-19T20:54:16.069695+00:00"
   },
   {
     "id": "3691ce8f3cef",
@@ -74,8 +74,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T16:33:57.455762+00:00",
-    "last_verified_at": "2026-12-19T16:33:57.455762+00:00"
+    "collected_at": "2026-12-19T20:54:16.070498+00:00",
+    "last_verified_at": "2026-12-19T20:54:16.070498+00:00"
   },
   {
     "id": "7d31c1261e00",
@@ -100,8 +100,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T16:33:57.456213+00:00",
-    "last_verified_at": "2026-12-19T16:33:57.456213+00:00"
+    "collected_at": "2026-12-19T20:54:16.070912+00:00",
+    "last_verified_at": "2026-12-19T20:54:16.070912+00:00"
   },
   {
     "id": "875d5e81a740",
@@ -126,8 +126,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T16:33:57.456698+00:00",
-    "last_verified_at": "2026-12-19T16:33:57.456698+00:00"
+    "collected_at": "2026-12-19T20:54:16.071320+00:00",
+    "last_verified_at": "2026-12-19T20:54:16.071320+00:00"
   },
   {
     "id": "59b6072c5a67",
@@ -152,8 +152,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T16:33:57.457374+00:00",
-    "last_verified_at": "2026-12-19T16:33:57.457374+00:00"
+    "collected_at": "2026-12-19T20:54:16.071927+00:00",
+    "last_verified_at": "2026-12-19T20:54:16.071927+00:00"
   },
   {
     "id": "175a71c60078",
@@ -178,8 +178,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T16:33:57.457665+00:00",
-    "last_verified_at": "2026-12-19T16:33:57.457665+00:00"
+    "collected_at": "2026-12-19T20:54:16.072178+00:00",
+    "last_verified_at": "2026-12-19T20:54:16.072178+00:00"
   },
   {
     "id": "19bd4c5911fb",
@@ -204,8 +204,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T16:33:57.457945+00:00",
-    "last_verified_at": "2026-12-19T16:33:57.457945+00:00"
+    "collected_at": "2026-12-19T20:54:16.072424+00:00",
+    "last_verified_at": "2026-12-19T20:54:16.072424+00:00"
   },
   {
     "id": "e9a14855afdb",
@@ -230,8 +230,8 @@
     "deadline": "Oct 27 - Dec 22, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.115843+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.115843+00:00"
+    "collected_at": "2026-12-19T20:54:21.686646+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.686646+00:00"
   },
   {
     "id": "4b113a63db84",
@@ -256,8 +256,8 @@
     "deadline": "Nov 11, 2026 - Jan 11, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.115894+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.115894+00:00"
+    "collected_at": "2026-12-19T20:54:21.686698+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.686698+00:00"
   },
   {
     "id": "9af10713428c",
@@ -282,8 +282,8 @@
     "deadline": "Dec 01, 2026 - Jan 25, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.115925+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.115925+00:00"
+    "collected_at": "2026-12-19T20:54:21.686724+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.686724+00:00"
   },
   {
     "id": "074a65c6a224",
@@ -308,8 +308,8 @@
     "deadline": "Nov 17, 2026 - Jan 12, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.115956+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.115956+00:00"
+    "collected_at": "2026-12-19T20:54:21.686751+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.686751+00:00"
   },
   {
     "id": "57a841d5c236",
@@ -334,34 +334,8 @@
     "deadline": "Dec 19, 2026 - Jan 18, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.115981+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.115981+00:00"
-  },
-  {
-    "id": "30cbfe7a508a",
-    "title": "Build with AI - PICO Space Program",
-    "organization": "XR Bootcamp",
-    "category": "hackathons",
-    "summary": "Hackathon aberto (Online). Temas: AR/VR, Machine Learning/AI, Web.",
-    "url": "https://pico-space-program.devpost.com/",
-    "source": "Devpost",
-    "action_label": "Inscrever-se",
-    "eligibility": {
-      "summary": "Aberto ao público (verifique regras no link oficial).",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "$ 65,000"
-    },
-    "modality": "online",
-    "location": "Online",
-    "scope": "internacional",
-    "area": "Tecnologia e Inovação",
-    "deadline": "Nov 18, 2026 - Feb 01, 2027",
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-19T16:34:04.116009+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.116009+00:00"
+    "collected_at": "2026-12-19T20:54:21.686771+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.686771+00:00"
   },
   {
     "id": "dc4a7a9f8460",
@@ -386,8 +360,34 @@
     "deadline": "Oct 20 - Dec 21, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.116034+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.116034+00:00"
+    "collected_at": "2026-12-19T20:54:21.686793+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.686793+00:00"
+  },
+  {
+    "id": "30cbfe7a508a",
+    "title": "Build with AI - PICO Space Program",
+    "organization": "XR Bootcamp",
+    "category": "hackathons",
+    "summary": "Hackathon aberto (Online). Temas: AR/VR, Machine Learning/AI, Web.",
+    "url": "https://pico-space-program.devpost.com/",
+    "source": "Devpost",
+    "action_label": "Inscrever-se",
+    "eligibility": {
+      "summary": "Aberto ao público (verifique regras no link oficial).",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "$ 65,000"
+    },
+    "modality": "online",
+    "location": "Online",
+    "scope": "internacional",
+    "area": "Tecnologia e Inovação",
+    "deadline": "Nov 18, 2026 - Feb 01, 2027",
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-19T20:54:21.686817+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.686817+00:00"
   },
   {
     "id": "db2ef1d54258",
@@ -412,8 +412,8 @@
     "deadline": "Nov 01 - Dec 26, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.116062+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.116062+00:00"
+    "collected_at": "2026-12-19T20:54:21.686841+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.686841+00:00"
   },
   {
     "id": "659bcdfb08a0",
@@ -438,8 +438,8 @@
     "deadline": "Nov 07 - Dec 25, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.116087+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.116087+00:00"
+    "collected_at": "2026-12-19T20:54:21.686863+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.686863+00:00"
   },
   {
     "id": "4c5875d54891",
@@ -464,8 +464,8 @@
     "deadline": "07/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.695509+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.695509+00:00"
+    "collected_at": "2026-12-19T20:54:21.925261+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.925261+00:00"
   },
   {
     "id": "5bb8577e6e44",
@@ -490,8 +490,8 @@
     "deadline": "05/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.695550+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.695550+00:00"
+    "collected_at": "2026-12-19T20:54:21.925303+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.925303+00:00"
   },
   {
     "id": "7f5c209d5aac",
@@ -516,8 +516,8 @@
     "deadline": "29/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.695574+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.695574+00:00"
+    "collected_at": "2026-12-19T20:54:21.925325+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.925325+00:00"
   },
   {
     "id": "5efafc103af1",
@@ -542,8 +542,8 @@
     "deadline": "26/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.695597+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.695597+00:00"
+    "collected_at": "2026-12-19T20:54:21.925347+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.925347+00:00"
   },
   {
     "id": "72c2a43fbfe7",
@@ -568,8 +568,8 @@
     "deadline": "24/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.695617+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.695617+00:00"
+    "collected_at": "2026-12-19T20:54:21.925364+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.925364+00:00"
   },
   {
     "id": "125b608f5a48",
@@ -594,8 +594,8 @@
     "deadline": "22/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.695636+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.695636+00:00"
+    "collected_at": "2026-12-19T20:54:21.925382+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.925382+00:00"
   },
   {
     "id": "a99a30889ccb",
@@ -620,8 +620,8 @@
     "deadline": "22/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.695656+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.695656+00:00"
+    "collected_at": "2026-12-19T20:54:21.925399+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.925399+00:00"
   },
   {
     "id": "e05e9371c95a",
@@ -646,8 +646,8 @@
     "deadline": "22/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.695683+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.695683+00:00"
+    "collected_at": "2026-12-19T20:54:21.925417+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.925417+00:00"
   },
   {
     "id": "9a7263da562d",
@@ -672,8 +672,8 @@
     "deadline": "20/12/2026 09:05 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.695712+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.695712+00:00"
+    "collected_at": "2026-12-19T20:54:21.925440+00:00",
+    "last_verified_at": "2026-12-19T20:54:21.925440+00:00"
   },
   {
     "id": "bde9b8e586ef",
@@ -698,8 +698,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.990896+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.990896+00:00"
+    "collected_at": "2026-12-19T20:54:22.068935+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.068935+00:00"
   },
   {
     "id": "20bd0edde504",
@@ -724,8 +724,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.991015+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.991015+00:00"
+    "collected_at": "2026-12-19T20:54:22.069051+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069051+00:00"
   },
   {
     "id": "d2aeb182170b",
@@ -750,8 +750,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.991097+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.991097+00:00"
+    "collected_at": "2026-12-19T20:54:22.069152+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069152+00:00"
   },
   {
     "id": "103be1ade29c",
@@ -776,8 +776,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.991171+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.991171+00:00"
+    "collected_at": "2026-12-19T20:54:22.069221+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069221+00:00"
   },
   {
     "id": "454af099200f",
@@ -802,8 +802,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.991246+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.991246+00:00"
+    "collected_at": "2026-12-19T20:54:22.069288+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069288+00:00"
   },
   {
     "id": "453371101909",
@@ -828,8 +828,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.991320+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.991320+00:00"
+    "collected_at": "2026-12-19T20:54:22.069353+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069353+00:00"
   },
   {
     "id": "db02eb7cab54",
@@ -854,8 +854,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.991423+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.991423+00:00"
+    "collected_at": "2026-12-19T20:54:22.069430+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069430+00:00"
   },
   {
     "id": "1e21b1ce7794",
@@ -880,8 +880,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.991514+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.991514+00:00"
+    "collected_at": "2026-12-19T20:54:22.069507+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069507+00:00"
   },
   {
     "id": "2d57d367060c",
@@ -906,8 +906,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.991608+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.991608+00:00"
+    "collected_at": "2026-12-19T20:54:22.069588+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069588+00:00"
   },
   {
     "id": "1e1636ec5153",
@@ -932,8 +932,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.991700+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.991700+00:00"
+    "collected_at": "2026-12-19T20:54:22.069671+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069671+00:00"
   },
   {
     "id": "06052ef31ad2",
@@ -958,8 +958,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.991777+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.991777+00:00"
+    "collected_at": "2026-12-19T20:54:22.069739+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069739+00:00"
   },
   {
     "id": "c44f54057f0c",
@@ -984,8 +984,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.991867+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.991867+00:00"
+    "collected_at": "2026-12-19T20:54:22.069819+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069819+00:00"
   },
   {
     "id": "3462cba5027c",
@@ -1010,8 +1010,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.991939+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.991939+00:00"
+    "collected_at": "2026-12-19T20:54:22.069883+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069883+00:00"
   },
   {
     "id": "6d79e2e11c14",
@@ -1036,8 +1036,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.992017+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.992017+00:00"
+    "collected_at": "2026-12-19T20:54:22.069952+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.069952+00:00"
   },
   {
     "id": "85699fdbe08f",
@@ -1062,8 +1062,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:04.992121+00:00",
-    "last_verified_at": "2026-12-19T16:34:04.992121+00:00"
+    "collected_at": "2026-12-19T20:54:22.070046+00:00",
+    "last_verified_at": "2026-12-19T20:54:22.070046+00:00"
   },
   {
     "id": "85b6192db757",
@@ -1088,8 +1088,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-19T16:34:06.786918+00:00",
-    "last_verified_at": "2026-12-19T16:34:06.786918+00:00"
+    "collected_at": "2026-12-19T20:54:23.631370+00:00",
+    "last_verified_at": "2026-12-19T20:54:23.631370+00:00"
   },
   {
     "id": "ffd577020613",
@@ -1114,8 +1114,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.457020+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.457020+00:00"
+    "collected_at": "2026-12-19T20:54:24.028965+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.028965+00:00"
   },
   {
     "id": "8fe041177c43",
@@ -1140,8 +1140,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.457955+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.457955+00:00"
+    "collected_at": "2026-12-19T20:54:24.029759+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.029759+00:00"
   },
   {
     "id": "a4ba8154a053",
@@ -1166,8 +1166,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.459043+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.459043+00:00"
+    "collected_at": "2026-12-19T20:54:24.030655+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.030655+00:00"
   },
   {
     "id": "68ba8e433eac",
@@ -1192,8 +1192,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.459768+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.459768+00:00"
+    "collected_at": "2026-12-19T20:54:24.031244+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.031244+00:00"
   },
   {
     "id": "1f286ca3f697",
@@ -1218,8 +1218,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.460801+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.460801+00:00"
+    "collected_at": "2026-12-19T20:54:24.032073+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.032073+00:00"
   },
   {
     "id": "021f04ae1e95",
@@ -1244,8 +1244,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.461489+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.461489+00:00"
+    "collected_at": "2026-12-19T20:54:24.032624+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.032624+00:00"
   },
   {
     "id": "fc0b8d6aa054",
@@ -1270,8 +1270,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.463002+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.463002+00:00"
+    "collected_at": "2026-12-19T20:54:24.033858+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.033858+00:00"
   },
   {
     "id": "9cde258f6b20",
@@ -1296,8 +1296,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.464304+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.464304+00:00"
+    "collected_at": "2026-12-19T20:54:24.034924+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.034924+00:00"
   },
   {
     "id": "0c065cddddfd",
@@ -1322,8 +1322,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.465166+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.465166+00:00"
+    "collected_at": "2026-12-19T20:54:24.035644+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.035644+00:00"
   },
   {
     "id": "77eaae05bf8c",
@@ -1348,8 +1348,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.465894+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.465894+00:00"
+    "collected_at": "2026-12-19T20:54:24.036232+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.036232+00:00"
   },
   {
     "id": "3d99fe829eea",
@@ -1374,8 +1374,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.466744+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.466744+00:00"
+    "collected_at": "2026-12-19T20:54:24.036923+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.036923+00:00"
   },
   {
     "id": "87e5e598a9d7",
@@ -1400,8 +1400,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.467848+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.467848+00:00"
+    "collected_at": "2026-12-19T20:54:24.037829+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.037829+00:00"
   },
   {
     "id": "4296c7a0cc78",
@@ -1426,8 +1426,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.468997+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.468997+00:00"
+    "collected_at": "2026-12-19T20:54:24.038762+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.038762+00:00"
   },
   {
     "id": "7c5642021b16",
@@ -1452,8 +1452,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.469720+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.469720+00:00"
+    "collected_at": "2026-12-19T20:54:24.039356+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.039356+00:00"
   },
   {
     "id": "9ebc22811d31",
@@ -1478,8 +1478,34 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:07.470468+00:00",
-    "last_verified_at": "2026-12-19T16:34:07.470468+00:00"
+    "collected_at": "2026-12-19T20:54:24.039958+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.039958+00:00"
+  },
+  {
+    "id": "8e9f07d1f041",
+    "title": "Code4AI: Python Coding AI Trainer",
+    "organization": "We Work Remotely",
+    "category": "competicoes",
+    "summary": "Headquarters: AZ URL: https://codeforai.tech/ At Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a&nbsp; 100% remote, flexible cont...",
+    "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+    "source": "We Work Remotely",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "online",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Tecnologia",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-19T20:54:24.454156+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.454156+00:00"
   },
   {
     "id": "608e2fe36b0b",
@@ -1504,8 +1530,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:09.438120+00:00",
-    "last_verified_at": "2026-12-19T16:34:09.438120+00:00"
+    "collected_at": "2026-12-19T20:54:24.457413+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.457413+00:00"
   },
   {
     "id": "14614aaded16",
@@ -1530,8 +1556,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:09.444570+00:00",
-    "last_verified_at": "2026-12-19T16:34:09.444570+00:00"
+    "collected_at": "2026-12-19T20:54:24.463295+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.463295+00:00"
   },
   {
     "id": "ab9646b8882b",
@@ -1556,7 +1582,7 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-19T16:34:09.448864+00:00",
-    "last_verified_at": "2026-12-19T16:34:09.448864+00:00"
+    "collected_at": "2026-12-19T20:54:24.467337+00:00",
+    "last_verified_at": "2026-12-19T20:54:24.467337+00:00"
   }
 ]
