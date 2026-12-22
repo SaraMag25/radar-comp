@@ -1,31 +1,5 @@
 [
   {
-    "id": "0cd4c70b27a8",
-    "title": "Inscrições abertas",
-    "organization": "Instituto Federal do Ceará (IFCE)",
-    "category": "editais",
-    "summary": "",
-    "url": "https://qselecao.ifce.edu.br/concurso.aspx?cod_concurso=9642",
-    "source": "IFCE — Portal de Editais",
-    "action_label": "Ver edital",
-    "eligibility": {
-      "summary": "Consulte o edital oficial.",
-      "any_university": null,
-      "free": true,
-      "remuneration": null,
-      "benefits": "Ver edital oficial"
-    },
-    "modality": "não informada",
-    "location": "Ceará, Brasil",
-    "scope": "brasil",
-    "area": "Educação, Pesquisa e Extensão",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "pt",
-    "collected_at": "2026-12-22T00:05:23.703196+00:00",
-    "last_verified_at": "2026-12-22T00:05:23.703196+00:00"
-  },
-  {
     "id": "bbc40f662e09",
     "title": "Pós-graduação (Especialização, Mestrado e Doutorado) [Fortaleza] Seleção para o Mestrado Acadêmico em Ciência da Computação (PPGCC) - Turma 2027 - Edital nº 43/2026 Edital: 43/2026 - IFCE/Fortaleza domain Seleção para: Fortaleza",
     "organization": "Instituto Federal do Ceará (IFCE)",
@@ -48,8 +22,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-22T00:05:23.704660+00:00",
-    "last_verified_at": "2026-12-22T00:05:23.704660+00:00"
+    "collected_at": "2026-12-22T13:32:14.035107+00:00",
+    "last_verified_at": "2026-12-22T13:32:14.035107+00:00"
   },
   {
     "id": "3691ce8f3cef",
@@ -74,8 +48,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-22T00:05:23.705145+00:00",
-    "last_verified_at": "2026-12-22T00:05:23.705145+00:00"
+    "collected_at": "2026-12-22T13:32:14.035633+00:00",
+    "last_verified_at": "2026-12-22T13:32:14.035633+00:00"
   },
   {
     "id": "7d31c1261e00",
@@ -100,8 +74,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-22T00:05:23.705397+00:00",
-    "last_verified_at": "2026-12-22T00:05:23.705397+00:00"
+    "collected_at": "2026-12-22T13:32:14.035916+00:00",
+    "last_verified_at": "2026-12-22T13:32:14.035916+00:00"
   },
   {
     "id": "875d5e81a740",
@@ -126,8 +100,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-22T00:05:23.705657+00:00",
-    "last_verified_at": "2026-12-22T00:05:23.705657+00:00"
+    "collected_at": "2026-12-22T13:32:14.036157+00:00",
+    "last_verified_at": "2026-12-22T13:32:14.036157+00:00"
   },
   {
     "id": "59b6072c5a67",
@@ -152,8 +126,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-22T00:05:23.705950+00:00",
-    "last_verified_at": "2026-12-22T00:05:23.705950+00:00"
+    "collected_at": "2026-12-22T13:32:14.036459+00:00",
+    "last_verified_at": "2026-12-22T13:32:14.036459+00:00"
   },
   {
     "id": "175a71c60078",
@@ -178,8 +152,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-22T00:05:23.706099+00:00",
-    "last_verified_at": "2026-12-22T00:05:23.706099+00:00"
+    "collected_at": "2026-12-22T13:32:14.036607+00:00",
+    "last_verified_at": "2026-12-22T13:32:14.036607+00:00"
   },
   {
     "id": "e9a14855afdb",
@@ -204,8 +178,8 @@
     "deadline": "Oct 27 - Dec 22, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.458759+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.458759+00:00"
+    "collected_at": "2026-12-22T13:32:20.560248+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.560248+00:00"
   },
   {
     "id": "4b113a63db84",
@@ -230,8 +204,8 @@
     "deadline": "Nov 11, 2026 - Jan 11, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.458802+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.458802+00:00"
+    "collected_at": "2026-12-22T13:32:20.560295+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.560295+00:00"
   },
   {
     "id": "9af10713428c",
@@ -256,8 +230,8 @@
     "deadline": "Dec 01, 2026 - Jan 25, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.458819+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.458819+00:00"
+    "collected_at": "2026-12-22T13:32:20.560315+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.560315+00:00"
   },
   {
     "id": "074a65c6a224",
@@ -282,8 +256,8 @@
     "deadline": "Nov 17, 2026 - Jan 12, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.458836+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.458836+00:00"
+    "collected_at": "2026-12-22T13:32:20.560334+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.560334+00:00"
   },
   {
     "id": "57a841d5c236",
@@ -299,7 +273,7 @@
       "any_university": true,
       "free": true,
       "remuneration": true,
-      "benefits": "$ 700"
+      "benefits": "$ 1,700"
     },
     "modality": "online",
     "location": "Online",
@@ -308,8 +282,8 @@
     "deadline": "Dec 19, 2026 - Jan 18, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.458850+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.458850+00:00"
+    "collected_at": "2026-12-22T13:32:20.560349+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.560349+00:00"
   },
   {
     "id": "30cbfe7a508a",
@@ -334,34 +308,8 @@
     "deadline": "Nov 18, 2026 - Feb 01, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.458867+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.458867+00:00"
-  },
-  {
-    "id": "db2ef1d54258",
-    "title": "GenHacks",
-    "organization": "Shail & Sharaf",
-    "category": "hackathons",
-    "summary": "Hackathon aberto (Online). Temas: Beginner Friendly, IoT, Machine Learning/AI.",
-    "url": "https://genhacks-open.devpost.com/",
-    "source": "Devpost",
-    "action_label": "Inscrever-se",
-    "eligibility": {
-      "summary": "Aberto ao público (verifique regras no link oficial).",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "$CAD 1,050"
-    },
-    "modality": "online",
-    "location": "Online",
-    "scope": "internacional",
-    "area": "Tecnologia e Inovação",
-    "deadline": "Nov 01 - Dec 26, 2026",
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:30.458880+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.458880+00:00"
+    "collected_at": "2026-12-22T13:32:20.560367+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.560367+00:00"
   },
   {
     "id": "4fb20065d8e0",
@@ -386,8 +334,34 @@
     "deadline": "Dec 20 - 27, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.458898+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.458898+00:00"
+    "collected_at": "2026-12-22T13:32:20.560383+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.560383+00:00"
+  },
+  {
+    "id": "db2ef1d54258",
+    "title": "GenHacks",
+    "organization": "Shail & Sharaf",
+    "category": "hackathons",
+    "summary": "Hackathon aberto (Online). Temas: Beginner Friendly, IoT, Machine Learning/AI.",
+    "url": "https://genhacks-open.devpost.com/",
+    "source": "Devpost",
+    "action_label": "Inscrever-se",
+    "eligibility": {
+      "summary": "Aberto ao público (verifique regras no link oficial).",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "$CAD 1,050"
+    },
+    "modality": "online",
+    "location": "Online",
+    "scope": "internacional",
+    "area": "Tecnologia e Inovação",
+    "deadline": "Nov 01 - Dec 26, 2026",
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:20.560401+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.560401+00:00"
   },
   {
     "id": "659bcdfb08a0",
@@ -412,8 +386,8 @@
     "deadline": "Nov 07 - Dec 25, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.458913+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.458913+00:00"
+    "collected_at": "2026-12-22T13:32:20.560416+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.560416+00:00"
   },
   {
     "id": "4c5875d54891",
@@ -438,8 +412,8 @@
     "deadline": "07/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.785705+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.785705+00:00"
+    "collected_at": "2026-12-22T13:32:20.913086+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.913086+00:00"
   },
   {
     "id": "5bb8577e6e44",
@@ -464,8 +438,8 @@
     "deadline": "05/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.785736+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.785736+00:00"
+    "collected_at": "2026-12-22T13:32:20.913124+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.913124+00:00"
   },
   {
     "id": "7f5c209d5aac",
@@ -490,8 +464,8 @@
     "deadline": "29/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.785748+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.785748+00:00"
+    "collected_at": "2026-12-22T13:32:20.913139+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.913139+00:00"
   },
   {
     "id": "5efafc103af1",
@@ -516,8 +490,8 @@
     "deadline": "26/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.785760+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.785760+00:00"
+    "collected_at": "2026-12-22T13:32:20.913150+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.913150+00:00"
   },
   {
     "id": "72c2a43fbfe7",
@@ -542,8 +516,8 @@
     "deadline": "24/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.785772+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.785772+00:00"
+    "collected_at": "2026-12-22T13:32:20.913161+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.913161+00:00"
   },
   {
     "id": "125b608f5a48",
@@ -568,8 +542,8 @@
     "deadline": "22/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.785782+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.785782+00:00"
+    "collected_at": "2026-12-22T13:32:20.913171+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.913171+00:00"
   },
   {
     "id": "a99a30889ccb",
@@ -594,8 +568,8 @@
     "deadline": "22/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.785792+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.785792+00:00"
+    "collected_at": "2026-12-22T13:32:20.913182+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.913182+00:00"
   },
   {
     "id": "e05e9371c95a",
@@ -620,8 +594,398 @@
     "deadline": "22/12/2026 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:30.785804+00:00",
-    "last_verified_at": "2026-12-22T00:05:30.785804+00:00"
+    "collected_at": "2026-12-22T13:32:20.913194+00:00",
+    "last_verified_at": "2026-12-22T13:32:20.913194+00:00"
+  },
+  {
+    "id": "bde9b8e586ef",
+    "title": "ACMLC--EI 2027 : 2027 9th Asia Conference on Machine Learning and Computing (ACMLC 2027)",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "2027 9th Asia Conference on Machine Learning and Computing (ACMLC 2027) [Suzhou, China] [Jul 23, 2027 - Jul 25, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204988&copyownerid=13881",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177348+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177348+00:00"
+  },
+  {
+    "id": "20bd0edde504",
+    "title": "ICSED--EI 2027 : 2027 9th International Conference on Software Engineering and Development (ICSED 2027)",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "2027 9th International Conference on Software Engineering and Development (ICSED 2027) [Xiamen, China] [Nov 12, 2027 - Nov 14, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204986&copyownerid=13881",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177437+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177437+00:00"
+  },
+  {
+    "id": "d2aeb182170b",
+    "title": "CPSIoT 2027 2027 : 15th International Conference on Cyber-Physical Systems",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "15th International Conference on Cyber-Physical Systems [Budva, Montenegro] [Jun 8, 2027 - Jun 11, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204870&copyownerid=184327",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177485+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177485+00:00"
+  },
+  {
+    "id": "103be1ade29c",
+    "title": "CPSIoT 2027 2027 : 15th International Conference on Cyber-Physical Systems",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "15th International Conference on Cyber-Physical Systems [Budva, Montenegro] [Jun 8, 2027 - Jun 11, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204869&copyownerid=184327",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177525+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177525+00:00"
+  },
+  {
+    "id": "454af099200f",
+    "title": "MECO 2027 : 16th Mediterranean Conference on Embedded Computing",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "16th Mediterranean Conference on Embedded Computing [Budva, Montenegro] [Jun 8, 2027 - Jun 11, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204868&copyownerid=184327",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177568+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177568+00:00"
+  },
+  {
+    "id": "453371101909",
+    "title": "AIiH 2027 : International Conference on AI in Healthcare 2027",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "International Conference on AI in Healthcare 2027 [Oxford] [Sep 1, 2027 - Sep 3, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204676&copyownerid=201536",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177612+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177612+00:00"
+  },
+  {
+    "id": "db02eb7cab54",
+    "title": "BDICN 2027 : 2027 6th International Conference on Big Data, Information and Computer Network",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "2027 6th International Conference on Big Data, Information and Computer Network [Guiyang, China] [Jan 15, 2027 - Jan 17, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204663&copyownerid=163220",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177663+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177663+00:00"
+  },
+  {
+    "id": "1e21b1ce7794",
+    "title": "BlockDLT 2027 : 3rd IEEE International Workshop on Blockchain and Distributed Ledger Technologies",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "3rd IEEE International Workshop on Blockchain and Distributed Ledger Technologies [Tokyo, Japan] [Jul 13, 2027 - Jul 16, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204658&copyownerid=191244",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177720+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177720+00:00"
+  },
+  {
+    "id": "2d57d367060c",
+    "title": "JCIS 2027 : JCIS 2027 : XXII Jornadas de Ciencia e Ingeniería de Servicios",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "JCIS 2027 : XXII Jornadas de Ciencia e Ingeniería de Servicios [Zaragoza (Spain)] [Jun 15, 2027 - Jun 17, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204649&copyownerid=201517",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177773+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177773+00:00"
+  },
+  {
+    "id": "1e1636ec5153",
+    "title": "CAICE 2027 : 2027 6th International Conference on Computer, Artificial Intelligence and Control Engineering",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "2027 6th International Conference on Computer, Artificial Intelligence and Control Engineering [Beijing, China] [Jan 15, 2027 - Jan 17, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204641&copyownerid=163220",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177828+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177828+00:00"
+  },
+  {
+    "id": "06052ef31ad2",
+    "title": "ACM CF 2027 : 24th ACM International Conference on Computing Frontiers",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "24th ACM International Conference on Computing Frontiers [Trento, Italy] [May 25, 2027 - May 27, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204521&copyownerid=195951",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177872+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177872+00:00"
+  },
+  {
+    "id": "c44f54057f0c",
+    "title": "ICRAMCS 2027 : International Conference on Research in Applied Mathematics and Computer Science ICRAMCS",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "International Conference on Research in Applied Mathematics and Computer Science ICRAMCS [Marrakech-Morocco] [Apr 22, 2027 - Apr 24, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204320&copyownerid=200972",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177926+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177926+00:00"
+  },
+  {
+    "id": "3462cba5027c",
+    "title": "MoreVMs 2027 : 11th Workshop on Virtual Machines and Language Implementations",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "11th Workshop on Virtual Machines and Language Implementations [Kyoto, Japan] [Mar 16, 2027 - Mar 16, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204318&copyownerid=193940",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "online",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.177966+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.177966+00:00"
+  },
+  {
+    "id": "6d79e2e11c14",
+    "title": "SE 2027 : 15th International Conference on Software Engineering &amp; Trends",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "15th International Conference on Software Engineering &amp; Trends [Vancouver, Canada] [Feb 27, 2027 - Feb 28, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204283&copyownerid=33993",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.178013+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.178013+00:00"
+  },
+  {
+    "id": "85699fdbe08f",
+    "title": "APT Warfare [Call for book Chapter] 2027 : Advanced Persistent Threats Warfare: Nation-State Cyber Threats and Critical Infrastructure Security [Springer Nature]",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "Advanced Persistent Threats Warfare: Nation-State Cyber Threats and Critical Infrastructure Security [Springer Nature] [Mar 30, 2027 - Mar 30, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204235&copyownerid=200938",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:21.178076+00:00",
+    "last_verified_at": "2026-12-22T13:32:21.178076+00:00"
   },
   {
     "id": "85b6192db757",
@@ -646,8 +1010,346 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-22T00:05:48.328941+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.328941+00:00"
+    "collected_at": "2026-12-22T13:32:22.941192+00:00",
+    "last_verified_at": "2026-12-22T13:32:22.941192+00:00"
+  },
+  {
+    "id": "51fca838b03d",
+    "title": "Senior Product Manager, Workforce Management & Staff Competency",
+    "organization": "Hi Rasmus",
+    "category": "estagios",
+    "summary": "Hi Rasmus — product. Â About Hi Rasmus &amp; the Role ð¤ Reports to : Chief Product Officer ð¼ Department : Product ð Location : Remote in the United States â³ Employment : Full-time ð¥ Direct reports :Â None ð...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.484417+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.484417+00:00"
+  },
+  {
+    "id": "5eefa96c704f",
+    "title": "Regional HR Manager",
+    "organization": "Act",
+    "category": "estagios",
+    "summary": "Act — hr, exec, sys admin, customer support. About ActAI There are over 5 billion users using basic applications today such email, notes, tasks, calendar and they're not AI-native. Our mission is to build proactive appli...",
+    "url": "https://remoteOK.com/remote-jobs/remote-regional-hr-manager-act-1139360",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "Beijing",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.484737+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.484737+00:00"
+  },
+  {
+    "id": "0e0a18f15abb",
+    "title": "Sr. Automation QA Engineer",
+    "organization": "Thomson Reuters",
+    "category": "estagios",
+    "summary": "Thomson Reuters — product. Job Description Are you passionate about the chance to bring your automation and quality assurance experience to a world class organization that is leading the way in both content and technolog...",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.485457+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.485457+00:00"
+  },
+  {
+    "id": "30862094dfcf",
+    "title": "Cloud Incident Response Sr. Consultant (Remote)",
+    "organization": "CrowdStrike",
+    "category": "estagios",
+    "summary": "CrowdStrike — devops. As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop br...",
+    "url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.486110+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.486110+00:00"
+  },
+  {
+    "id": "f2622fb0668e",
+    "title": "Sales Product Specialist",
+    "organization": "Thomson Reuters",
+    "category": "estagios",
+    "summary": "Thomson Reuters — product. Job Description This Product Specialist role serves as the subject matter expert for assigned products in the Corporate Markets, training account managers and solution consultants, supporting s...",
+    "url": "https://remoteOK.com/remote-jobs/remote-sales-product-specialist-thomson-reuters-1139355",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.486989+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.486989+00:00"
+  },
+  {
+    "id": "77ff0cc9feac",
+    "title": "Senior Cybersecurity Engineer, Incident Commander",
+    "organization": "NVIDIA",
+    "category": "estagios",
+    "summary": "NVIDIA — devops. NVIDIA is seeking a senior technical leader to command complex, high-impact security incidents across corporate, cloud, product, and AI environments. As part of the Cyber Defense &amp; Response team, you...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.487377+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.487377+00:00"
+  },
+  {
+    "id": "0bd1a922bf21",
+    "title": "Account Manager, Healthcare - MedTech",
+    "organization": "NVIDIA",
+    "category": "estagios",
+    "summary": "NVIDIA — product. NVIDIA is seeking an Account Manager to grow our Digital Devices business within General Accounts, with a focus on MedTech. In this full-time role, youâll work with medical device manufacturers and in...",
+    "url": "https://remoteOK.com/remote-jobs/remote-account-manager-healthcare-medtech-nvidia-1139353",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.487687+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.487687+00:00"
+  },
+  {
+    "id": "b6cb0c232d9a",
+    "title": "Sr. Director, Technical Program Management - AI Systems (Remote)",
+    "organization": "CrowdStrike",
+    "category": "estagios",
+    "summary": "CrowdStrike — devops. As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop br...",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.488450+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.488450+00:00"
+  },
+  {
+    "id": "b8e2e1ad90bd",
+    "title": "Product Specialist",
+    "organization": "Thomson Reuters",
+    "category": "estagios",
+    "summary": "Thomson Reuters — product. Job Description In the role of Product Specialist, you will serve as a customer-facing legal-tech enablement expert, training and supporting customers on CoCounsel, Practical Law, and Westlawâ...",
+    "url": "https://remoteOK.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.489181+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.489181+00:00"
+  },
+  {
+    "id": "569630bf88fb",
+    "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
+    "organization": "CrowdStrike",
+    "category": "estagios",
+    "summary": "CrowdStrike — programming. As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to st...",
+    "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.489785+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.489785+00:00"
+  },
+  {
+    "id": "56ad845611bd",
+    "title": "Senior UX Designer, Marketing",
+    "organization": "GitLab",
+    "category": "estagios",
+    "summary": "GitLab — design. GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and a...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "North America",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.490494+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.490494+00:00"
+  },
+  {
+    "id": "afb85c025fe9",
+    "title": "Manager/Senior Manager, Forward Deployed Engineering",
+    "organization": "Databricks",
+    "category": "estagios",
+    "summary": "Databricks — programming. CSQ427R331 About the Team Databricks' Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team. We work with our most strategic customers to desi...",
+    "url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "Asia",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.491000+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.491000+00:00"
+  },
+  {
+    "id": "53dd48e70e8f",
+    "title": "Sr. Machine Learning Scientist (R14403)",
+    "organization": "Oportun",
+    "category": "estagios",
+    "summary": "Oportun — programming. Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities...",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "Asia",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-22T13:32:23.491699+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.491699+00:00"
   },
   {
     "id": "1a77b13d49aa",
@@ -672,8 +1374,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:48.908225+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.908225+00:00"
+    "collected_at": "2026-12-22T13:32:23.492098+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.492098+00:00"
   },
   {
     "id": "2172c7c941ae",
@@ -698,346 +1400,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:48.908448+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.908448+00:00"
-  },
-  {
-    "id": "f882907cfa94",
-    "title": "Senior Product Manager - Financials",
-    "organization": "Buildertrend",
-    "category": "estagios",
-    "summary": "Buildertrend — product. Compensation: $120,000-$180,000 Location: United States â Remote or Omaha, NE - Hybrid Â The job:Â As a Senior Product Manager on Buildertrendâs Financials team, youâll shape the tools that ...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.908934+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.908934+00:00"
-  },
-  {
-    "id": "b5456cd79994",
-    "title": "CMC Product Lead (Regulatory Consultant in Argentina)",
-    "organization": "Syneos Health",
-    "category": "estagios",
-    "summary": "Syneos Health — product. CMC Product Lead (Regulatory Consultant in Argentina) Syneos HealthÂ® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innov...",
-    "url": "https://remoteOK.com/remote-jobs/remote-cmc-product-lead-regulatory-consultant-in-argentina-syneos-health-1139339",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Latin America",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.909260+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.909260+00:00"
-  },
-  {
-    "id": "c65a1ab3d173",
-    "title": "Recruiter",
-    "organization": "BrowserStack",
-    "category": "estagios",
-    "summary": "BrowserStack — exec. Who are we and what do we do? BrowserStack is the world's leading software testing platform powering over two million tests every day across 22 global data centers. BrowserStack's products help devel...",
-    "url": "https://remoteOK.com/remote-jobs/remote-recruiter-browserstack-1139338",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Asia",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.909548+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.909548+00:00"
-  },
-  {
-    "id": "2dc6aaede8bf",
-    "title": "Customer Engineering Manager",
-    "organization": "BrowserStack",
-    "category": "estagios",
-    "summary": "BrowserStack — devops. Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deli...",
-    "url": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Asia",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.909892+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.909892+00:00"
-  },
-  {
-    "id": "cdb42033cccf",
-    "title": "Staff Engineer / Tech Lead- HazardHub",
-    "organization": "Guidewire",
-    "category": "estagios",
-    "summary": "Guidewire — devops. Summary Guidewire is seeking a Staff Engineer / Tech Lead to own agency in the engineering behind HazardHub, the P&amp;C insurance industryâs most comprehensive API for property risk data, casualty ...",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.910400+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.910400+00:00"
-  },
-  {
-    "id": "2f498368ed64",
-    "title": "Senior Manager, Product Design - AI",
-    "organization": "Buildertrend",
-    "category": "estagios",
-    "summary": "Buildertrend — product. Compensation: $180,000-$210,000 per year Location: United States â Remote or Omaha, NE - Hybrid Â The job:Â As Senior Manager, Product Design, AI at Buildertrend, you'll lead design for how buil...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.910955+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.910955+00:00"
-  },
-  {
-    "id": "18b16f7bacfb",
-    "title": "Nexthink Experience Delivery Lead",
-    "organization": "Unisys",
-    "category": "estagios",
-    "summary": "Unisys — product. What success looks like in this role: â¢ Overall accountability of a success of delivering experience as a service. Monitor automation progress, identify issues and risks, and create mitigation plans w...",
-    "url": "https://remoteOK.com/remote-jobs/remote-nexthink-experience-delivery-lead-unisys-1139326",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.911309+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.911309+00:00"
-  },
-  {
-    "id": "f86b3581c778",
-    "title": "Sr. Manager, Transformation",
-    "organization": "CDW",
-    "category": "estagios",
-    "summary": "CDW — product. A Senior Manager, Transformation will strengthen CDWâs ability to execute and sustain enterprise-wide transformation by driving cross-functional accountability, preserving institutional knowledge, and bu...",
-    "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-transformation-cdw-1139319",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.911737+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.911737+00:00"
-  },
-  {
-    "id": "900a713e7c04",
-    "title": "Associate Director, Systems and Process Excellence",
-    "organization": "Gilead",
-    "category": "estagios",
-    "summary": "Gilead — exec. At Gilead, weâre creating a healthier world for all people. For more than 35 years, weâve tackled diseases such as HIV, viral hepatitis, COVID-19 and cancer â working relentlessly to develop therapie...",
-    "url": "https://remoteOK.com/remote-jobs/remote-associate-director-systems-and-process-excellence-gilead-1139317",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.912282+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.912282+00:00"
-  },
-  {
-    "id": "2b73fba9e344",
-    "title": "Senior Counsel II â Development Legal Business Partner",
-    "organization": "Gilead",
-    "category": "estagios",
-    "summary": "Gilead — other. At Gilead, weâre creating a healthier world for all people. For more than 35 years, weâve tackled diseases such as HIV, viral hepatitis, COVID-19 and cancer â working relentlessly to develop therapi...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-counsel-ii-development-legal-business-partner-gilead-1139315",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.913256+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.913256+00:00"
-  },
-  {
-    "id": "1e0599183d9f",
-    "title": "Senior Specialist Legal Editor, Â Capital Markets & Corporate Governance (Startups)",
-    "organization": "Thomson Reuters",
-    "category": "estagios",
-    "summary": "Thomson Reuters — other. Senior Specialist Legal Editor, Â Capital Markets &amp; Corporate Governance (Startups) Role Summary: We are seeking an experienced capital markets lawyer with significant experience advising sta...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-capital-markets-corporate-governance-startups-thomson-reuters-1139310",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.914018+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.914018+00:00"
-  },
-  {
-    "id": "a5ce380b3055",
-    "title": "Senior Specialist Legal Editor, Corp & M&A (Private Equity)",
-    "organization": "Thomson Reuters",
-    "category": "estagios",
-    "summary": "Thomson Reuters — other. Senior Specialist Legal Editor, Corp &amp; M&amp;A (Private Equity) Role Summary: We are seeking an experienced Private Equity lawyer to join the Practical Law Corporate and M&amp;A team in the U...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-corp-ma-private-equity-thomson-reuters-1139309",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.914738+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.914738+00:00"
-  },
-  {
-    "id": "515c07edd49a",
-    "title": "Assistant General Counsel",
-    "organization": "Thomson Reuters",
-    "category": "estagios",
-    "summary": "Thomson Reuters — devops. Job Description Thomson Reuters is seeking an experienced, commercially minded, and people-focusedÂ Assistant General Counsel Â to join our Legal &amp; Privacy function. Reporting directly to th...",
-    "url": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Europe",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-22T00:05:48.915494+00:00",
-    "last_verified_at": "2026-12-22T00:05:48.915494+00:00"
+    "collected_at": "2026-12-22T13:32:23.492291+00:00",
+    "last_verified_at": "2026-12-22T13:32:23.492291+00:00"
   },
   {
     "id": "b56dd8de4a11",
@@ -1062,8 +1426,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:49.923683+00:00",
-    "last_verified_at": "2026-12-22T00:05:49.923683+00:00"
+    "collected_at": "2026-12-22T13:32:25.453029+00:00",
+    "last_verified_at": "2026-12-22T13:32:25.453029+00:00"
   },
   {
     "id": "8e9f07d1f041",
@@ -1088,8 +1452,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:49.923932+00:00",
-    "last_verified_at": "2026-12-22T00:05:49.923932+00:00"
+    "collected_at": "2026-12-22T13:32:25.453255+00:00",
+    "last_verified_at": "2026-12-22T13:32:25.453255+00:00"
   },
   {
     "id": "608e2fe36b0b",
@@ -1114,8 +1478,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:49.926022+00:00",
-    "last_verified_at": "2026-12-22T00:05:49.926022+00:00"
+    "collected_at": "2026-12-22T13:32:25.455257+00:00",
+    "last_verified_at": "2026-12-22T13:32:25.455257+00:00"
   },
   {
     "id": "14614aaded16",
@@ -1140,8 +1504,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:49.929933+00:00",
-    "last_verified_at": "2026-12-22T00:05:49.929933+00:00"
+    "collected_at": "2026-12-22T13:32:25.459261+00:00",
+    "last_verified_at": "2026-12-22T13:32:25.459261+00:00"
   },
   {
     "id": "ab9646b8882b",
@@ -1166,7 +1530,7 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-22T00:05:49.933945+00:00",
-    "last_verified_at": "2026-12-22T00:05:49.933945+00:00"
+    "collected_at": "2026-12-22T13:32:25.463164+00:00",
+    "last_verified_at": "2026-12-22T13:32:25.463164+00:00"
   }
 ]
