@@ -22,8 +22,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-29T23:07:51.750053+00:00",
-    "last_verified_at": "2026-12-29T23:07:51.750053+00:00"
+    "collected_at": "2026-12-30T05:03:36.447833+00:00",
+    "last_verified_at": "2026-12-30T05:03:36.447833+00:00"
   },
   {
     "id": "bbc40f662e09",
@@ -48,8 +48,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-29T23:07:51.750381+00:00",
-    "last_verified_at": "2026-12-29T23:07:51.750381+00:00"
+    "collected_at": "2026-12-30T05:03:36.448040+00:00",
+    "last_verified_at": "2026-12-30T05:03:36.448040+00:00"
   },
   {
     "id": "186edb9b1717",
@@ -74,8 +74,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-29T23:07:51.750604+00:00",
-    "last_verified_at": "2026-12-29T23:07:51.750604+00:00"
+    "collected_at": "2026-12-30T05:03:36.448153+00:00",
+    "last_verified_at": "2026-12-30T05:03:36.448153+00:00"
   },
   {
     "id": "5e97f3bc41b3",
@@ -100,8 +100,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-29T23:07:51.750826+00:00",
-    "last_verified_at": "2026-12-29T23:07:51.750826+00:00"
+    "collected_at": "2026-12-30T05:03:36.448274+00:00",
+    "last_verified_at": "2026-12-30T05:03:36.448274+00:00"
   },
   {
     "id": "875d5e81a740",
@@ -126,8 +126,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-29T23:07:51.752599+00:00",
-    "last_verified_at": "2026-12-29T23:07:51.752599+00:00"
+    "collected_at": "2026-12-30T05:03:36.449250+00:00",
+    "last_verified_at": "2026-12-30T05:03:36.449250+00:00"
   },
   {
     "id": "59b6072c5a67",
@@ -152,8 +152,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-29T23:07:51.753353+00:00",
-    "last_verified_at": "2026-12-29T23:07:51.753353+00:00"
+    "collected_at": "2026-12-30T05:03:36.449662+00:00",
+    "last_verified_at": "2026-12-30T05:03:36.449662+00:00"
   },
   {
     "id": "175a71c60078",
@@ -178,8 +178,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-29T23:07:51.753646+00:00",
-    "last_verified_at": "2026-12-29T23:07:51.753646+00:00"
+    "collected_at": "2026-12-30T05:03:36.449812+00:00",
+    "last_verified_at": "2026-12-30T05:03:36.449812+00:00"
   },
   {
     "id": "19bd4c5911fb",
@@ -204,8 +204,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-29T23:07:51.753935+00:00",
-    "last_verified_at": "2026-12-29T23:07:51.753935+00:00"
+    "collected_at": "2026-12-30T05:03:36.449967+00:00",
+    "last_verified_at": "2026-12-30T05:03:36.449967+00:00"
   },
   {
     "id": "4b113a63db84",
@@ -230,8 +230,8 @@
     "deadline": "Nov 11, 2026 - Jan 11, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:07:59.469503+00:00",
-    "last_verified_at": "2026-12-29T23:07:59.469503+00:00"
+    "collected_at": "2026-12-30T05:03:43.077586+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.077586+00:00"
   },
   {
     "id": "9af10713428c",
@@ -256,8 +256,8 @@
     "deadline": "Dec 01, 2026 - Jan 25, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:07:59.469553+00:00",
-    "last_verified_at": "2026-12-29T23:07:59.469553+00:00"
+    "collected_at": "2026-12-30T05:03:43.077620+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.077620+00:00"
   },
   {
     "id": "074a65c6a224",
@@ -282,8 +282,8 @@
     "deadline": "Nov 17, 2026 - Jan 12, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:07:59.469587+00:00",
-    "last_verified_at": "2026-12-29T23:07:59.469587+00:00"
+    "collected_at": "2026-12-30T05:03:43.077639+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.077639+00:00"
   },
   {
     "id": "57a841d5c236",
@@ -308,8 +308,8 @@
     "deadline": "Dec 19, 2026 - Jan 18, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:07:59.469614+00:00",
-    "last_verified_at": "2026-12-29T23:07:59.469614+00:00"
+    "collected_at": "2026-12-30T05:03:43.077654+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.077654+00:00"
   },
   {
     "id": "758eef1d3379",
@@ -334,8 +334,8 @@
     "deadline": "Dec 18, 2026 - Mar 11, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:07:59.469642+00:00",
-    "last_verified_at": "2026-12-29T23:07:59.469642+00:00"
+    "collected_at": "2026-12-30T05:03:43.077669+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.077669+00:00"
   },
   {
     "id": "30cbfe7a508a",
@@ -360,8 +360,8 @@
     "deadline": "Nov 18, 2026 - Feb 01, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:07:59.469670+00:00",
-    "last_verified_at": "2026-12-29T23:07:59.469670+00:00"
+    "collected_at": "2026-12-30T05:03:43.077685+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.077685+00:00"
   },
   {
     "id": "4dd5b7f24988",
@@ -386,8 +386,8 @@
     "deadline": "Dec 01 - 31, 2026",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:07:59.469697+00:00",
-    "last_verified_at": "2026-12-29T23:07:59.469697+00:00"
+    "collected_at": "2026-12-30T05:03:43.077700+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.077700+00:00"
   },
   {
     "id": "579f931cdb89",
@@ -412,8 +412,8 @@
     "deadline": "Jul 16, 2026 - Jan 15, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:07:59.469726+00:00",
-    "last_verified_at": "2026-12-29T23:07:59.469726+00:00"
+    "collected_at": "2026-12-30T05:03:43.077717+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.077717+00:00"
   },
   {
     "id": "5c34188ae7f0",
@@ -438,8 +438,8 @@
     "deadline": "Dec 14, 2026 - Jan 17, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:07:59.469752+00:00",
-    "last_verified_at": "2026-12-29T23:07:59.469752+00:00"
+    "collected_at": "2026-12-30T05:03:43.077731+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.077731+00:00"
   },
   {
     "id": "73c8f5e3d9a7",
@@ -464,8 +464,8 @@
     "deadline": "12/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-29T23:07:59.868729+00:00",
-    "last_verified_at": "2026-12-29T23:07:59.868729+00:00"
+    "collected_at": "2026-12-30T05:03:43.318064+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.318064+00:00"
   },
   {
     "id": "4c5875d54891",
@@ -490,8 +490,8 @@
     "deadline": "07/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-29T23:07:59.868776+00:00",
-    "last_verified_at": "2026-12-29T23:07:59.868776+00:00"
+    "collected_at": "2026-12-30T05:03:43.318091+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.318091+00:00"
   },
   {
     "id": "5bb8577e6e44",
@@ -516,8 +516,60 @@
     "deadline": "05/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-29T23:07:59.868803+00:00",
-    "last_verified_at": "2026-12-29T23:07:59.868803+00:00"
+    "collected_at": "2026-12-30T05:03:43.318103+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.318103+00:00"
+  },
+  {
+    "id": "49f8ffb7f91d",
+    "title": "CRV 2027 : The 24th Conference on Robots and Vision (CRV 2027)",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "The 24th Conference on Robots and Vision (CRV 2027) [Toronto, Canada] [Jun 14, 2027 - Jun 17, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205134&copyownerid=201772",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-30T05:03:43.554120+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554120+00:00"
+  },
+  {
+    "id": "7d6dbb7eb887",
+    "title": "CRV 2027 : The 24th Conference on Robots and Vision (CRV 2027)",
+    "organization": "WikiCFP / Conferências",
+    "category": "congressos",
+    "summary": "The 24th Conference on Robots and Vision (CRV 2027) [Toronto, Canada] [Jun 14, 2027 - Jun 17, 2027]",
+    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205133&copyownerid=201772",
+    "source": "WikiCFP",
+    "action_label": "Submeter trabalho",
+    "eligibility": {
+      "summary": "Verifique os critérios no link oficial.",
+      "any_university": null,
+      "free": null,
+      "remuneration": null,
+      "benefits": "Ver chamada oficial"
+    },
+    "modality": "não informada",
+    "location": "Internacional",
+    "scope": "internacional",
+    "area": "Computação e Pesquisa",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-30T05:03:43.554173+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554173+00:00"
   },
   {
     "id": "bde9b8e586ef",
@@ -542,8 +594,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.356167+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.356167+00:00"
+    "collected_at": "2026-12-30T05:03:43.554226+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554226+00:00"
   },
   {
     "id": "20bd0edde504",
@@ -568,8 +620,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.356287+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.356287+00:00"
+    "collected_at": "2026-12-30T05:03:43.554279+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554279+00:00"
   },
   {
     "id": "d2aeb182170b",
@@ -594,8 +646,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.356370+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.356370+00:00"
+    "collected_at": "2026-12-30T05:03:43.554324+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554324+00:00"
   },
   {
     "id": "103be1ade29c",
@@ -620,8 +672,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.356480+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.356480+00:00"
+    "collected_at": "2026-12-30T05:03:43.554364+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554364+00:00"
   },
   {
     "id": "454af099200f",
@@ -646,8 +698,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.356564+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.356564+00:00"
+    "collected_at": "2026-12-30T05:03:43.554406+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554406+00:00"
   },
   {
     "id": "453371101909",
@@ -672,8 +724,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.356641+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.356641+00:00"
+    "collected_at": "2026-12-30T05:03:43.554449+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554449+00:00"
   },
   {
     "id": "db02eb7cab54",
@@ -698,8 +750,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.356730+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.356730+00:00"
+    "collected_at": "2026-12-30T05:03:43.554499+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554499+00:00"
   },
   {
     "id": "1e21b1ce7794",
@@ -724,8 +776,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.356819+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.356819+00:00"
+    "collected_at": "2026-12-30T05:03:43.554557+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554557+00:00"
   },
   {
     "id": "2d57d367060c",
@@ -750,8 +802,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.356912+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.356912+00:00"
+    "collected_at": "2026-12-30T05:03:43.554609+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554609+00:00"
   },
   {
     "id": "1e1636ec5153",
@@ -776,8 +828,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.357008+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.357008+00:00"
+    "collected_at": "2026-12-30T05:03:43.554686+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554686+00:00"
   },
   {
     "id": "06052ef31ad2",
@@ -802,8 +854,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.357087+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.357087+00:00"
+    "collected_at": "2026-12-30T05:03:43.554730+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554730+00:00"
   },
   {
     "id": "c44f54057f0c",
@@ -828,8 +880,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.357179+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.357179+00:00"
+    "collected_at": "2026-12-30T05:03:43.554782+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554782+00:00"
   },
   {
     "id": "3462cba5027c",
@@ -854,60 +906,112 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.357254+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.357254+00:00"
+    "collected_at": "2026-12-30T05:03:43.554823+00:00",
+    "last_verified_at": "2026-12-30T05:03:43.554823+00:00"
   },
   {
-    "id": "6d79e2e11c14",
-    "title": "SE 2027 : 15th International Conference on Software Engineering &amp; Trends",
-    "organization": "WikiCFP / Conferências",
-    "category": "congressos",
-    "summary": "15th International Conference on Software Engineering &amp; Trends [Vancouver, Canada] [Feb 27, 2027 - Feb 28, 2027]",
-    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204283&copyownerid=33993",
-    "source": "WikiCFP",
-    "action_label": "Submeter trabalho",
+    "id": "37dbc7bc1123",
+    "title": "Marketing Analytics Manager",
+    "organization": "Keeper Security",
+    "category": "estagios",
+    "summary": "Keeper Security — marketing. Keeper Security is hiring a driven Marketing Analytics Manager who is passionate about data, insights and performance measurement to drive pipeline and revenue growth. This is a 100% remote p...",
+    "url": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
     "eligibility": {
-      "summary": "Verifique os critérios no link oficial.",
-      "any_university": null,
-      "free": null,
-      "remuneration": null,
-      "benefits": "Ver chamada oficial"
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
     },
-    "modality": "não informada",
-    "location": "Internacional",
+    "modality": "online",
+    "location": "US Only",
     "scope": "internacional",
-    "area": "Computação e Pesquisa",
+    "area": "Desenvolvimento e Tech",
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.357335+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.357335+00:00"
+    "collected_at": "2026-12-30T05:03:46.250092+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.250092+00:00"
   },
   {
-    "id": "85699fdbe08f",
-    "title": "APT Warfare [Call for book Chapter] 2027 : Advanced Persistent Threats Warfare: Nation-State Cyber Threats and Critical Infrastructure Security [Springer Nature]",
-    "organization": "WikiCFP / Conferências",
-    "category": "congressos",
-    "summary": "Advanced Persistent Threats Warfare: Nation-State Cyber Threats and Critical Infrastructure Security [Springer Nature] [Mar 30, 2027 - Mar 30, 2027]",
-    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204235&copyownerid=200938",
-    "source": "WikiCFP",
-    "action_label": "Submeter trabalho",
+    "id": "674274b2f9c6",
+    "title": "Analyst Relations Manager",
+    "organization": "Rubrik Job Board",
+    "category": "estagios",
+    "summary": "Rubrik Job Board — marketing. Analyst Relations Manager, Identity &amp; Agentic Our focus is on people who produce extraordinary results. We need individuals who are comfortable in ambiguity and energized by a challenge....",
+    "url": "https://remoteOK.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
     "eligibility": {
-      "summary": "Verifique os critérios no link oficial.",
-      "any_university": null,
-      "free": null,
-      "remuneration": null,
-      "benefits": "Ver chamada oficial"
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
     },
-    "modality": "não informada",
-    "location": "Internacional",
+    "modality": "online",
+    "location": "US Only",
     "scope": "internacional",
-    "area": "Computação e Pesquisa",
+    "area": "Desenvolvimento e Tech",
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:00.357457+00:00",
-    "last_verified_at": "2026-12-29T23:08:00.357457+00:00"
+    "collected_at": "2026-12-30T05:03:46.250723+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.250723+00:00"
+  },
+  {
+    "id": "d5af5f47e37e",
+    "title": "Product Manager - AI Inference & Model Serving",
+    "organization": "Mirantis",
+    "category": "estagios",
+    "summary": "Mirantis — product. Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learn...",
+    "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-30T05:03:46.251113+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.251113+00:00"
+  },
+  {
+    "id": "4e9a86778eef",
+    "title": "Product Manager, AI Inference Infrastructure",
+    "organization": "Mirantis",
+    "category": "estagios",
+    "summary": "Mirantis — product. Company Description About Mirantis &amp; the Role Mirantis builds k0rdent AI , a Kubernetes-native control plane for operating GPU infrastructure and distributed AI workloads across on-premises, cloud...",
+    "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-30T05:03:46.251355+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.251355+00:00"
   },
   {
     "id": "b1059e670b93",
@@ -932,8 +1036,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:03.288682+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.288682+00:00"
+    "collected_at": "2026-12-30T05:03:46.251932+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.251932+00:00"
   },
   {
     "id": "740879726cf8",
@@ -958,8 +1062,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:03.289403+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.289403+00:00"
+    "collected_at": "2026-12-30T05:03:46.252310+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.252310+00:00"
   },
   {
     "id": "985ae75112c2",
@@ -984,8 +1088,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:03.290162+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.290162+00:00"
+    "collected_at": "2026-12-30T05:03:46.252713+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.252713+00:00"
   },
   {
     "id": "8bdac5503f6d",
@@ -1010,8 +1114,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:03.291114+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.291114+00:00"
+    "collected_at": "2026-12-30T05:03:46.253226+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.253226+00:00"
   },
   {
     "id": "250576f7a8d6",
@@ -1036,8 +1140,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:03.291898+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.291898+00:00"
+    "collected_at": "2026-12-30T05:03:46.253656+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.253656+00:00"
   },
   {
     "id": "40660e47116b",
@@ -1062,8 +1166,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:03.292987+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.292987+00:00"
+    "collected_at": "2026-12-30T05:03:46.254246+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.254246+00:00"
   },
   {
     "id": "2c1b8cf9802d",
@@ -1088,8 +1192,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:03.293862+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.293862+00:00"
+    "collected_at": "2026-12-30T05:03:46.254730+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.254730+00:00"
   },
   {
     "id": "17d5df685fb7",
@@ -1114,8 +1218,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:03.294755+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.294755+00:00"
+    "collected_at": "2026-12-30T05:03:46.255230+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.255230+00:00"
   },
   {
     "id": "a016557f851d",
@@ -1140,8 +1244,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:03.295986+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.295986+00:00"
+    "collected_at": "2026-12-30T05:03:46.255905+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.255905+00:00"
   },
   {
     "id": "6472cbe2174a",
@@ -1166,8 +1270,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:03.296516+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.296516+00:00"
+    "collected_at": "2026-12-30T05:03:46.256187+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.256187+00:00"
   },
   {
     "id": "8347956132cc",
@@ -1192,112 +1296,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:03.297494+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.297494+00:00"
-  },
-  {
-    "id": "dc49c16875a8",
-    "title": "Professional Services Associate Project Manager (Remote)",
-    "organization": "CrowdStrike",
-    "category": "estagios",
-    "summary": "CrowdStrike — devops. As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop br...",
-    "url": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-29T23:08:03.298393+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.298393+00:00"
-  },
-  {
-    "id": "c3c1aaf9b45c",
-    "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
-    "organization": "CrowdStrike",
-    "category": "estagios",
-    "summary": "CrowdStrike — devops. As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop br...",
-    "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-29T23:08:03.299441+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.299441+00:00"
-  },
-  {
-    "id": "2c0c65bdd562",
-    "title": "Senior Marketing Orchestration Manager",
-    "organization": "Ping Identity",
-    "category": "estagios",
-    "summary": "Ping Identity — devops. About Ping Identity:Â At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just somethi...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-29T23:08:03.300684+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.300684+00:00"
-  },
-  {
-    "id": "61ce10b9bf5e",
-    "title": "Staff Machine Learning Scientist (R14406)",
-    "organization": "Oportun",
-    "category": "estagios",
-    "summary": "Oportun — product. Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Op...",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Worldwide",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-29T23:08:03.301986+00:00",
-    "last_verified_at": "2026-12-29T23:08:03.301986+00:00"
+    "collected_at": "2026-12-30T05:03:46.256728+00:00",
+    "last_verified_at": "2026-12-30T05:03:46.256728+00:00"
   },
   {
     "id": "8e9f07d1f041",
@@ -1322,8 +1322,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:05.171651+00:00",
-    "last_verified_at": "2026-12-29T23:08:05.171651+00:00"
+    "collected_at": "2026-12-30T05:03:47.015223+00:00",
+    "last_verified_at": "2026-12-30T05:03:47.015223+00:00"
   },
   {
     "id": "ab9646b8882b",
@@ -1348,8 +1348,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:05.179611+00:00",
-    "last_verified_at": "2026-12-29T23:08:05.179611+00:00"
+    "collected_at": "2026-12-30T05:03:47.020373+00:00",
+    "last_verified_at": "2026-12-30T05:03:47.020373+00:00"
   },
   {
     "id": "b56dd8de4a11",
@@ -1374,7 +1374,7 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-29T23:08:05.190909+00:00",
-    "last_verified_at": "2026-12-29T23:08:05.190909+00:00"
+    "collected_at": "2026-12-30T05:03:47.027340+00:00",
+    "last_verified_at": "2026-12-30T05:03:47.027340+00:00"
   }
 ]
