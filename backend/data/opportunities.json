@@ -22,8 +22,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-31T13:56:01.023352+00:00",
-    "last_verified_at": "2026-12-31T13:56:01.023352+00:00"
+    "collected_at": "2026-12-31T23:11:58.089674+00:00",
+    "last_verified_at": "2026-12-31T23:11:58.089674+00:00"
   },
   {
     "id": "bbc40f662e09",
@@ -48,8 +48,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-31T13:56:01.023699+00:00",
-    "last_verified_at": "2026-12-31T13:56:01.023699+00:00"
+    "collected_at": "2026-12-31T23:11:58.089946+00:00",
+    "last_verified_at": "2026-12-31T23:11:58.089946+00:00"
   },
   {
     "id": "186edb9b1717",
@@ -74,8 +74,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-31T13:56:01.023909+00:00",
-    "last_verified_at": "2026-12-31T13:56:01.023909+00:00"
+    "collected_at": "2026-12-31T23:11:58.090088+00:00",
+    "last_verified_at": "2026-12-31T23:11:58.090088+00:00"
   },
   {
     "id": "5e97f3bc41b3",
@@ -100,34 +100,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-31T13:56:01.024130+00:00",
-    "last_verified_at": "2026-12-31T13:56:01.024130+00:00"
-  },
-  {
-    "id": "875d5e81a740",
-    "title": "Seleção Incubadora de Empresas [Maracanaú] Edital Nº 5/2026 - Seleção de projetos para o programa de incubação de empresas (fluxo contínuo) Edital: 5/2026 - DEPPI-MAR domain Seleção para: Maracanaú",
-    "organization": "Instituto Federal do Ceará (IFCE)",
-    "category": "editais",
-    "summary": "",
-    "url": "https://ifce.edu.br/campus/maracanau/empreenda-no-ifce/maracanau-edital-n-52026-selecao-de-projetos-para-o-programa-de-incubacao-de-empresas-fluxo-continuo/",
-    "source": "IFCE — Portal de Editais",
-    "action_label": "Ver edital",
-    "eligibility": {
-      "summary": "Consulte o edital oficial.",
-      "any_university": null,
-      "free": true,
-      "remuneration": null,
-      "benefits": "Ver edital oficial"
-    },
-    "modality": "não informada",
-    "location": "Ceará, Brasil",
-    "scope": "brasil",
-    "area": "Educação, Pesquisa e Extensão",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "pt",
-    "collected_at": "2026-12-31T13:56:01.025341+00:00",
-    "last_verified_at": "2026-12-31T13:56:01.025341+00:00"
+    "collected_at": "2026-12-31T23:11:58.090239+00:00",
+    "last_verified_at": "2026-12-31T23:11:58.090239+00:00"
   },
   {
     "id": "59b6072c5a67",
@@ -152,8 +126,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-31T13:56:01.025896+00:00",
-    "last_verified_at": "2026-12-31T13:56:01.025896+00:00"
+    "collected_at": "2026-12-31T23:11:58.091100+00:00",
+    "last_verified_at": "2026-12-31T23:11:58.091100+00:00"
   },
   {
     "id": "175a71c60078",
@@ -178,8 +152,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2026-12-31T13:56:01.026180+00:00",
-    "last_verified_at": "2026-12-31T13:56:01.026180+00:00"
+    "collected_at": "2026-12-31T23:11:58.091296+00:00",
+    "last_verified_at": "2026-12-31T23:11:58.091296+00:00"
   },
   {
     "id": "4b113a63db84",
@@ -204,8 +178,8 @@
     "deadline": "Nov 11, 2026 - Jan 11, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.005866+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.005866+00:00"
+    "collected_at": "2026-12-31T23:12:03.889554+00:00",
+    "last_verified_at": "2026-12-31T23:12:03.889554+00:00"
   },
   {
     "id": "9af10713428c",
@@ -230,8 +204,8 @@
     "deadline": "Dec 01, 2026 - Jan 25, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.005921+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.005921+00:00"
+    "collected_at": "2026-12-31T23:12:03.889603+00:00",
+    "last_verified_at": "2026-12-31T23:12:03.889603+00:00"
   },
   {
     "id": "074a65c6a224",
@@ -256,8 +230,8 @@
     "deadline": "Nov 17, 2026 - Jan 12, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.005956+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.005956+00:00"
+    "collected_at": "2026-12-31T23:12:03.889627+00:00",
+    "last_verified_at": "2026-12-31T23:12:03.889627+00:00"
   },
   {
     "id": "57a841d5c236",
@@ -282,8 +256,8 @@
     "deadline": "Dec 19, 2026 - Jan 18, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.005983+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.005983+00:00"
+    "collected_at": "2026-12-31T23:12:03.889644+00:00",
+    "last_verified_at": "2026-12-31T23:12:03.889644+00:00"
   },
   {
     "id": "758eef1d3379",
@@ -308,8 +282,8 @@
     "deadline": "Dec 18, 2026 - Mar 11, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.006010+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.006010+00:00"
+    "collected_at": "2026-12-31T23:12:03.889662+00:00",
+    "last_verified_at": "2026-12-31T23:12:03.889662+00:00"
   },
   {
     "id": "30cbfe7a508a",
@@ -334,60 +308,8 @@
     "deadline": "Nov 18, 2026 - Feb 01, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.006038+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.006038+00:00"
-  },
-  {
-    "id": "4dd5b7f24988",
-    "title": "Zyrelyx Global AI Hackathon",
-    "organization": "Zyrelyx",
-    "category": "hackathons",
-    "summary": "Hackathon aberto (Online). Temas: Machine Learning/AI, Open Ended, Web.",
-    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-    "source": "Devpost",
-    "action_label": "Inscrever-se",
-    "eligibility": {
-      "summary": "Aberto ao público (verifique regras no link oficial).",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "$ 14,375"
-    },
-    "modality": "online",
-    "location": "Online",
-    "scope": "internacional",
-    "area": "Tecnologia e Inovação",
-    "deadline": "Dec 01 - 31, 2026",
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-31T13:56:07.006065+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.006065+00:00"
-  },
-  {
-    "id": "579f931cdb89",
-    "title": "Code for Humanity",
-    "organization": "nill",
-    "category": "hackathons",
-    "summary": "Hackathon aberto (Online). Temas: Education, Machine Learning/AI, Web.",
-    "url": "https://code-for-humanity.devpost.com/",
-    "source": "Devpost",
-    "action_label": "Inscrever-se",
-    "eligibility": {
-      "summary": "Aberto ao público (verifique regras no link oficial).",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "$ 0"
-    },
-    "modality": "online",
-    "location": "Online",
-    "scope": "internacional",
-    "area": "Tecnologia e Inovação",
-    "deadline": "Jul 16, 2026 - Jan 15, 2027",
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-31T13:56:07.006094+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.006094+00:00"
+    "collected_at": "2026-12-31T23:12:03.889680+00:00",
+    "last_verified_at": "2026-12-31T23:12:03.889680+00:00"
   },
   {
     "id": "5c34188ae7f0",
@@ -412,8 +334,60 @@
     "deadline": "Dec 14, 2026 - Jan 17, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.006120+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.006120+00:00"
+    "collected_at": "2026-12-31T23:12:03.889696+00:00",
+    "last_verified_at": "2026-12-31T23:12:03.889696+00:00"
+  },
+  {
+    "id": "579f931cdb89",
+    "title": "Code for Humanity",
+    "organization": "nill",
+    "category": "hackathons",
+    "summary": "Hackathon aberto (Online). Temas: Education, Machine Learning/AI, Web.",
+    "url": "https://code-for-humanity.devpost.com/",
+    "source": "Devpost",
+    "action_label": "Inscrever-se",
+    "eligibility": {
+      "summary": "Aberto ao público (verifique regras no link oficial).",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "$ 0"
+    },
+    "modality": "online",
+    "location": "Online",
+    "scope": "internacional",
+    "area": "Tecnologia e Inovação",
+    "deadline": "Jul 16, 2026 - Jan 15, 2027",
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-31T23:12:03.889715+00:00",
+    "last_verified_at": "2026-12-31T23:12:03.889715+00:00"
+  },
+  {
+    "id": "3320f3fff5b3",
+    "title": "Learn AR with SPECS",
+    "organization": "Devpost",
+    "category": "hackathons",
+    "summary": "Hackathon aberto (Online). Temas: AR/VR, Machine Learning/AI, Design.",
+    "url": "https://learn-specs.devpost.com/",
+    "source": "Devpost",
+    "action_label": "Inscrever-se",
+    "eligibility": {
+      "summary": "Aberto ao público (verifique regras no link oficial).",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "$ 2,500"
+    },
+    "modality": "online",
+    "location": "Online",
+    "scope": "internacional",
+    "area": "Tecnologia e Inovação",
+    "deadline": "Dec 22, 2026 - Jan 25, 2027",
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-31T23:12:03.889733+00:00",
+    "last_verified_at": "2026-12-31T23:12:03.889733+00:00"
   },
   {
     "id": "73c8f5e3d9a7",
@@ -438,8 +412,8 @@
     "deadline": "12/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.292879+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.292879+00:00"
+    "collected_at": "2026-12-31T23:12:04.240615+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.240615+00:00"
   },
   {
     "id": "4c5875d54891",
@@ -464,8 +438,8 @@
     "deadline": "07/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.292926+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.292926+00:00"
+    "collected_at": "2026-12-31T23:12:04.240656+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.240656+00:00"
   },
   {
     "id": "5bb8577e6e44",
@@ -490,8 +464,8 @@
     "deadline": "05/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.292948+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.292948+00:00"
+    "collected_at": "2026-12-31T23:12:04.240670+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.240670+00:00"
   },
   {
     "id": "b013938db647",
@@ -516,8 +490,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.511958+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.511958+00:00"
+    "collected_at": "2026-12-31T23:12:04.523083+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523083+00:00"
   },
   {
     "id": "49f8ffb7f91d",
@@ -542,8 +516,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.512067+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.512067+00:00"
+    "collected_at": "2026-12-31T23:12:04.523170+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523170+00:00"
   },
   {
     "id": "7d6dbb7eb887",
@@ -568,8 +542,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.512144+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.512144+00:00"
+    "collected_at": "2026-12-31T23:12:04.523221+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523221+00:00"
   },
   {
     "id": "bde9b8e586ef",
@@ -594,8 +568,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.512232+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.512232+00:00"
+    "collected_at": "2026-12-31T23:12:04.523281+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523281+00:00"
   },
   {
     "id": "20bd0edde504",
@@ -620,8 +594,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.512325+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.512325+00:00"
+    "collected_at": "2026-12-31T23:12:04.523344+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523344+00:00"
   },
   {
     "id": "d2aeb182170b",
@@ -646,8 +620,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.512403+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.512403+00:00"
+    "collected_at": "2026-12-31T23:12:04.523398+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523398+00:00"
   },
   {
     "id": "103be1ade29c",
@@ -672,8 +646,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.512476+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.512476+00:00"
+    "collected_at": "2026-12-31T23:12:04.523447+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523447+00:00"
   },
   {
     "id": "454af099200f",
@@ -698,8 +672,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.512552+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.512552+00:00"
+    "collected_at": "2026-12-31T23:12:04.523497+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523497+00:00"
   },
   {
     "id": "453371101909",
@@ -724,8 +698,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.512639+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.512639+00:00"
+    "collected_at": "2026-12-31T23:12:04.523546+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523546+00:00"
   },
   {
     "id": "db02eb7cab54",
@@ -750,8 +724,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.512729+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.512729+00:00"
+    "collected_at": "2026-12-31T23:12:04.523606+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523606+00:00"
   },
   {
     "id": "1e21b1ce7794",
@@ -776,8 +750,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.512815+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.512815+00:00"
+    "collected_at": "2026-12-31T23:12:04.523662+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523662+00:00"
   },
   {
     "id": "2d57d367060c",
@@ -802,8 +776,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.512904+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.512904+00:00"
+    "collected_at": "2026-12-31T23:12:04.523721+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523721+00:00"
   },
   {
     "id": "1e1636ec5153",
@@ -828,8 +802,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.512997+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.512997+00:00"
+    "collected_at": "2026-12-31T23:12:04.523785+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523785+00:00"
   },
   {
     "id": "06052ef31ad2",
@@ -854,8 +828,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.513074+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.513074+00:00"
+    "collected_at": "2026-12-31T23:12:04.523850+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523850+00:00"
   },
   {
     "id": "c44f54057f0c",
@@ -880,8 +854,242 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:07.513169+00:00",
-    "last_verified_at": "2026-12-31T13:56:07.513169+00:00"
+    "collected_at": "2026-12-31T23:12:04.523914+00:00",
+    "last_verified_at": "2026-12-31T23:12:04.523914+00:00"
+  },
+  {
+    "id": "a21d14a5243f",
+    "title": "Senior Technical Recruiter (Remote Opportunity)",
+    "organization": "VetsEZ",
+    "category": "estagios",
+    "summary": "VetsEZ — exec. VetsEZ is currently looking for a Senior Technical Recruiter for a 100% remote position supporting a growing portfolio of federal government healthcare technology programs. You will recruit for a wide rang...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-recruiter-remote-opportunity-vetsez-1139608",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-31T23:12:06.943380+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.943380+00:00"
+  },
+  {
+    "id": "c11d622f8378",
+    "title": "Practice Growth Specialist",
+    "organization": "Fullscript",
+    "category": "estagios",
+    "summary": "Fullscript — customer support. About Fullscript Â Weâre an industry-leading health technology company on a mission to help people get better. We started in 2011 with one simple idea. Make it easier for practitioners to...",
+    "url": "https://remoteOK.com/remote-jobs/remote-practice-growth-specialist-fullscript-1139604",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "Canada Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-31T23:12:06.944022+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.944022+00:00"
+  },
+  {
+    "id": "c8e18dac7b0b",
+    "title": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+    "organization": "CrowdStrike",
+    "category": "estagios",
+    "summary": "CrowdStrike — devops. As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop br...",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-31T23:12:06.944898+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.944898+00:00"
+  },
+  {
+    "id": "d052de07738f",
+    "title": "DevOps Engineer (US Remote)",
+    "organization": "Motorola Solutions",
+    "category": "estagios",
+    "summary": "Motorola Solutions — devops. Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer ev...",
+    "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-31T23:12:06.945502+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.945502+00:00"
+  },
+  {
+    "id": "df7dd8934517",
+    "title": "Technical Writer (Remote Opportunity)",
+    "organization": "Mind Computing",
+    "category": "estagios",
+    "summary": "Mind Computing — other. Mind Computing is seeking a full-time, 100% remote Technical Writer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have a strong technical background a...",
+    "url": "https://remoteOK.com/remote-jobs/remote-technical-writer-remote-opportunity-mind-computing-1139600",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-31T23:12:06.945885+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.945885+00:00"
+  },
+  {
+    "id": "bfa63bb24bef",
+    "title": "UI/UX Designer (Remote Opportunity)",
+    "organization": "Mind Computing",
+    "category": "estagios",
+    "summary": "Mind Computing — design. Mind Computing is seeking a fulltime, 100% remote UI/UX Designer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will apply Human-Centered Design (HCD) prin...",
+    "url": "https://remoteOK.com/remote-jobs/remote-ui-ux-designer-remote-opportunity-mind-computing-1139595",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-31T23:12:06.946216+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.946216+00:00"
+  },
+  {
+    "id": "15fea72f2b9a",
+    "title": "Senior COBOL Programmer, zOS Mainframe",
+    "organization": "Unisys",
+    "category": "estagios",
+    "summary": "Unisys — programming. What success looks like in this role: Senior COBOL developer supporting legacy manufacturing applications (AMAPS and MSS, including MSS Aftermarket) on IBM z/OS. The role is the most experienced tec...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-31T23:12:06.946641+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.946641+00:00"
+  },
+  {
+    "id": "c694482aecad",
+    "title": "Senior Account Executive - Inbound Sales",
+    "organization": "BrowserStack",
+    "category": "estagios",
+    "summary": "BrowserStack — sales. Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliv...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-inbound-sales-browserstack-1139593",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "Asia",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-31T23:12:06.947185+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.947185+00:00"
+  },
+  {
+    "id": "d248b03a33ff",
+    "title": "Regional Sales Manager, Public Sector (Transport)",
+    "organization": "CrowdStrike",
+    "category": "estagios",
+    "summary": "CrowdStrike — sales. As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop bre...",
+    "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-transport-crowdstrike-1139590",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "UK Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2026-12-31T23:12:06.947749+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.947749+00:00"
   },
   {
     "id": "29678c829b1b",
@@ -906,8 +1114,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:10.657114+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.657114+00:00"
+    "collected_at": "2026-12-31T23:12:06.948383+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.948383+00:00"
   },
   {
     "id": "00fed7e0aac4",
@@ -932,8 +1140,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:10.658060+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.658060+00:00"
+    "collected_at": "2026-12-31T23:12:06.949006+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.949006+00:00"
   },
   {
     "id": "03ee01da315b",
@@ -958,8 +1166,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:10.659073+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.659073+00:00"
+    "collected_at": "2026-12-31T23:12:06.949678+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.949678+00:00"
   },
   {
     "id": "b4a7179318a7",
@@ -984,8 +1192,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:10.660144+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.660144+00:00"
+    "collected_at": "2026-12-31T23:12:06.950402+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.950402+00:00"
   },
   {
     "id": "ee210a2bf964",
@@ -1010,8 +1218,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:10.661141+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.661141+00:00"
+    "collected_at": "2026-12-31T23:12:06.951090+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.951090+00:00"
   },
   {
     "id": "6afaa91643bd",
@@ -1036,242 +1244,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:10.661950+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.661950+00:00"
-  },
-  {
-    "id": "e28dd14b7fae",
-    "title": "Founding Software Engineer",
-    "organization": "Neuroscale AI",
-    "category": "estagios",
-    "summary": "Neuroscale AI — dev, design, saas, react. About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applicat...",
-    "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Remoto",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-31T13:56:10.662984+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.662984+00:00"
-  },
-  {
-    "id": "a062cc44e7fe",
-    "title": "Staff DevOps Eng",
-    "organization": "Ad Hoc",
-    "category": "estagios",
-    "summary": "Ad Hoc — design, ansible, sys admin, infosec. Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet p...",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Mc Lean",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-31T13:56:10.664057+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.664057+00:00"
-  },
-  {
-    "id": "cf98507e7e3c",
-    "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
-    "organization": "NVIDIA",
-    "category": "estagios",
-    "summary": "NVIDIA — devops. Sr Software Engineer - Distributed Systems Engineer, EDA Infrastructure NVIDIA is hiring engineers to build and scale the infrastructure that supports our Electronic Design Automation (EDA) workloads. We...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-31T13:56:10.664807+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.664807+00:00"
-  },
-  {
-    "id": "2499d030dbeb",
-    "title": "Senior Compliance & Risk Advisor, EMEA",
-    "organization": "Fiserv",
-    "category": "estagios",
-    "summary": "Fiserv — other. Calling all innovators â find your future at Fiserv. Weâre Fiserv, a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial instit...",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-compliance-risk-advisor-emea-fiserv-1139575",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "UK Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-31T13:56:10.666145+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.666145+00:00"
-  },
-  {
-    "id": "7d135be7738c",
-    "title": "System Software Engineer",
-    "organization": "NVIDIA",
-    "category": "estagios",
-    "summary": "NVIDIA — programming. NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing pe...",
-    "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-31T13:56:10.666794+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.666794+00:00"
-  },
-  {
-    "id": "3935cdb6393e",
-    "title": "Accountant- Netsuite",
-    "organization": "Uvation",
-    "category": "estagios",
-    "summary": "Uvation — finance. Job Summary Uvation is looking for an Accountant with strong hands-on NetSuite experience to manage day-to-day accounting across Accounts Receivable, Accounts Payable and the General Ledger. The role c...",
-    "url": "https://remoteOK.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "Asia",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-31T13:56:10.667155+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.667155+00:00"
-  },
-  {
-    "id": "37dbc7bc1123",
-    "title": "Marketing Analytics Manager",
-    "organization": "Keeper Security",
-    "category": "estagios",
-    "summary": "Keeper Security — marketing. Keeper Security is hiring a driven Marketing Analytics Manager who is passionate about data, insights and performance measurement to drive pipeline and revenue growth. This is a 100% remote p...",
-    "url": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-31T13:56:10.668494+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.668494+00:00"
-  },
-  {
-    "id": "674274b2f9c6",
-    "title": "Analyst Relations Manager",
-    "organization": "Rubrik Job Board",
-    "category": "estagios",
-    "summary": "Rubrik Job Board — marketing. Analyst Relations Manager, Identity &amp; Agentic Our focus is on people who produce extraordinary results. We need individuals who are comfortable in ambiguity and energized by a challenge....",
-    "url": "https://remoteOK.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-31T13:56:10.669603+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.669603+00:00"
-  },
-  {
-    "id": "d5af5f47e37e",
-    "title": "Product Manager - AI Inference & Model Serving",
-    "organization": "Mirantis",
-    "category": "estagios",
-    "summary": "Mirantis — product. Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learn...",
-    "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2026-12-31T13:56:10.670325+00:00",
-    "last_verified_at": "2026-12-31T13:56:10.670325+00:00"
+    "collected_at": "2026-12-31T23:12:06.951627+00:00",
+    "last_verified_at": "2026-12-31T23:12:06.951627+00:00"
   },
   {
     "id": "ab9646b8882b",
@@ -1296,7 +1270,7 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2026-12-31T13:56:11.625306+00:00",
-    "last_verified_at": "2026-12-31T13:56:11.625306+00:00"
+    "collected_at": "2026-12-31T23:12:09.559154+00:00",
+    "last_verified_at": "2026-12-31T23:12:09.559154+00:00"
   }
 ]
