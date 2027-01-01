@@ -22,8 +22,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2027-01-01T05:31:46.769672+00:00",
-    "last_verified_at": "2027-01-01T05:31:46.769672+00:00"
+    "collected_at": "2027-01-01T14:33:35.259783+00:00",
+    "last_verified_at": "2027-01-01T14:33:35.259783+00:00"
   },
   {
     "id": "bbc40f662e09",
@@ -48,8 +48,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2027-01-01T05:31:46.769885+00:00",
-    "last_verified_at": "2027-01-01T05:31:46.769885+00:00"
+    "collected_at": "2027-01-01T14:33:35.260025+00:00",
+    "last_verified_at": "2027-01-01T14:33:35.260025+00:00"
   },
   {
     "id": "186edb9b1717",
@@ -74,8 +74,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2027-01-01T05:31:46.770003+00:00",
-    "last_verified_at": "2027-01-01T05:31:46.770003+00:00"
+    "collected_at": "2027-01-01T14:33:35.260165+00:00",
+    "last_verified_at": "2027-01-01T14:33:35.260165+00:00"
   },
   {
     "id": "5e97f3bc41b3",
@@ -100,8 +100,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2027-01-01T05:31:46.770130+00:00",
-    "last_verified_at": "2027-01-01T05:31:46.770130+00:00"
+    "collected_at": "2027-01-01T14:33:35.260314+00:00",
+    "last_verified_at": "2027-01-01T14:33:35.260314+00:00"
   },
   {
     "id": "59b6072c5a67",
@@ -126,8 +126,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2027-01-01T05:31:46.770834+00:00",
-    "last_verified_at": "2027-01-01T05:31:46.770834+00:00"
+    "collected_at": "2027-01-01T14:33:35.261422+00:00",
+    "last_verified_at": "2027-01-01T14:33:35.261422+00:00"
   },
   {
     "id": "175a71c60078",
@@ -152,8 +152,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "pt",
-    "collected_at": "2027-01-01T05:31:46.770991+00:00",
-    "last_verified_at": "2027-01-01T05:31:46.770991+00:00"
+    "collected_at": "2027-01-01T14:33:35.261634+00:00",
+    "last_verified_at": "2027-01-01T14:33:35.261634+00:00"
   },
   {
     "id": "4b113a63db84",
@@ -178,8 +178,8 @@
     "deadline": "Nov 11, 2026 - Jan 11, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:53.591537+00:00",
-    "last_verified_at": "2027-01-01T05:31:53.591537+00:00"
+    "collected_at": "2027-01-01T14:33:40.981868+00:00",
+    "last_verified_at": "2027-01-01T14:33:40.981868+00:00"
   },
   {
     "id": "9af10713428c",
@@ -204,8 +204,8 @@
     "deadline": "Dec 01, 2026 - Jan 25, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:53.591574+00:00",
-    "last_verified_at": "2027-01-01T05:31:53.591574+00:00"
+    "collected_at": "2027-01-01T14:33:40.981914+00:00",
+    "last_verified_at": "2027-01-01T14:33:40.981914+00:00"
   },
   {
     "id": "074a65c6a224",
@@ -230,8 +230,8 @@
     "deadline": "Nov 17, 2026 - Jan 12, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:53.591596+00:00",
-    "last_verified_at": "2027-01-01T05:31:53.591596+00:00"
+    "collected_at": "2027-01-01T14:33:40.981937+00:00",
+    "last_verified_at": "2027-01-01T14:33:40.981937+00:00"
   },
   {
     "id": "57a841d5c236",
@@ -256,8 +256,8 @@
     "deadline": "Dec 19, 2026 - Jan 18, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:53.591612+00:00",
-    "last_verified_at": "2027-01-01T05:31:53.591612+00:00"
+    "collected_at": "2027-01-01T14:33:40.981954+00:00",
+    "last_verified_at": "2027-01-01T14:33:40.981954+00:00"
   },
   {
     "id": "758eef1d3379",
@@ -282,8 +282,8 @@
     "deadline": "Dec 18, 2026 - Mar 11, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:53.591628+00:00",
-    "last_verified_at": "2027-01-01T05:31:53.591628+00:00"
+    "collected_at": "2027-01-01T14:33:40.981971+00:00",
+    "last_verified_at": "2027-01-01T14:33:40.981971+00:00"
   },
   {
     "id": "30cbfe7a508a",
@@ -308,8 +308,8 @@
     "deadline": "Nov 18, 2026 - Feb 01, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:53.591644+00:00",
-    "last_verified_at": "2027-01-01T05:31:53.591644+00:00"
+    "collected_at": "2027-01-01T14:33:40.981989+00:00",
+    "last_verified_at": "2027-01-01T14:33:40.981989+00:00"
   },
   {
     "id": "5c34188ae7f0",
@@ -334,8 +334,8 @@
     "deadline": "Dec 14, 2026 - Jan 17, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:53.591659+00:00",
-    "last_verified_at": "2027-01-01T05:31:53.591659+00:00"
+    "collected_at": "2027-01-01T14:33:40.982005+00:00",
+    "last_verified_at": "2027-01-01T14:33:40.982005+00:00"
   },
   {
     "id": "579f931cdb89",
@@ -360,8 +360,8 @@
     "deadline": "Jul 16, 2026 - Jan 15, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:53.591677+00:00",
-    "last_verified_at": "2027-01-01T05:31:53.591677+00:00"
+    "collected_at": "2027-01-01T14:33:40.982024+00:00",
+    "last_verified_at": "2027-01-01T14:33:40.982024+00:00"
   },
   {
     "id": "3320f3fff5b3",
@@ -386,8 +386,8 @@
     "deadline": "Dec 22, 2026 - Jan 25, 2027",
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:53.591693+00:00",
-    "last_verified_at": "2027-01-01T05:31:53.591693+00:00"
+    "collected_at": "2027-01-01T14:33:40.982041+00:00",
+    "last_verified_at": "2027-01-01T14:33:40.982041+00:00"
   },
   {
     "id": "73c8f5e3d9a7",
@@ -412,8 +412,8 @@
     "deadline": "12/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.010727+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.010727+00:00"
+    "collected_at": "2027-01-01T14:33:41.264661+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.264661+00:00"
   },
   {
     "id": "4c5875d54891",
@@ -438,8 +438,8 @@
     "deadline": "07/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.010755+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.010755+00:00"
+    "collected_at": "2027-01-01T14:33:41.264707+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.264707+00:00"
   },
   {
     "id": "5bb8577e6e44",
@@ -464,8 +464,8 @@
     "deadline": "05/01/2027 14:35 UTC",
     "status": "UPCOMING",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.010767+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.010767+00:00"
+    "collected_at": "2027-01-01T14:33:41.264720+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.264720+00:00"
   },
   {
     "id": "b013938db647",
@@ -490,8 +490,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.393731+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.393731+00:00"
+    "collected_at": "2027-01-01T14:33:41.486774+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.486774+00:00"
   },
   {
     "id": "49f8ffb7f91d",
@@ -516,8 +516,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.393794+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.393794+00:00"
+    "collected_at": "2027-01-01T14:33:41.486861+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.486861+00:00"
   },
   {
     "id": "7d6dbb7eb887",
@@ -542,8 +542,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.393839+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.393839+00:00"
+    "collected_at": "2027-01-01T14:33:41.486911+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.486911+00:00"
   },
   {
     "id": "bde9b8e586ef",
@@ -568,8 +568,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.393893+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.393893+00:00"
+    "collected_at": "2027-01-01T14:33:41.486971+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.486971+00:00"
   },
   {
     "id": "20bd0edde504",
@@ -594,8 +594,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.393949+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.393949+00:00"
+    "collected_at": "2027-01-01T14:33:41.487033+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.487033+00:00"
   },
   {
     "id": "d2aeb182170b",
@@ -620,8 +620,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.393998+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.393998+00:00"
+    "collected_at": "2027-01-01T14:33:41.487087+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.487087+00:00"
   },
   {
     "id": "103be1ade29c",
@@ -646,8 +646,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.394040+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.394040+00:00"
+    "collected_at": "2027-01-01T14:33:41.487136+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.487136+00:00"
   },
   {
     "id": "454af099200f",
@@ -672,8 +672,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.394086+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.394086+00:00"
+    "collected_at": "2027-01-01T14:33:41.487187+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.487187+00:00"
   },
   {
     "id": "453371101909",
@@ -698,8 +698,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.394130+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.394130+00:00"
+    "collected_at": "2027-01-01T14:33:41.487236+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.487236+00:00"
   },
   {
     "id": "db02eb7cab54",
@@ -724,8 +724,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.394183+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.394183+00:00"
+    "collected_at": "2027-01-01T14:33:41.487295+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.487295+00:00"
   },
   {
     "id": "1e21b1ce7794",
@@ -750,8 +750,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.394234+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.394234+00:00"
+    "collected_at": "2027-01-01T14:33:41.487352+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.487352+00:00"
   },
   {
     "id": "2d57d367060c",
@@ -776,8 +776,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.394289+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.394289+00:00"
+    "collected_at": "2027-01-01T14:33:41.487413+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.487413+00:00"
   },
   {
     "id": "1e1636ec5153",
@@ -802,8 +802,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.394356+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.394356+00:00"
+    "collected_at": "2027-01-01T14:33:41.487489+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.487489+00:00"
   },
   {
     "id": "06052ef31ad2",
@@ -828,8 +828,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.394403+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.394403+00:00"
+    "collected_at": "2027-01-01T14:33:41.487543+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.487543+00:00"
   },
   {
     "id": "c44f54057f0c",
@@ -854,8 +854,86 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:54.394459+00:00",
-    "last_verified_at": "2027-01-01T05:31:54.394459+00:00"
+    "collected_at": "2027-01-01T14:33:41.487603+00:00",
+    "last_verified_at": "2027-01-01T14:33:41.487603+00:00"
+  },
+  {
+    "id": "3dec061571ee",
+    "title": "Senior Product Designer",
+    "organization": "Super Dispatch",
+    "category": "estagios",
+    "summary": "Super Dispatch — design. About the role Super Dispatch is looking for a Senior Product Designer for Shipper TMS. Dealerships, auctions, and auto transport brokers use Shipper TMS every day to manage their vehicle shipmen...",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "Europe",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2027-01-01T14:33:43.723161+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.723161+00:00"
+  },
+  {
+    "id": "3f604b0946f3",
+    "title": "Sr. Manager, Core Operations",
+    "organization": "Samsara",
+    "category": "estagios",
+    "summary": "Samsara — exec. Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operationsâ¢ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) da...",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2027-01-01T14:33:43.724279+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.724279+00:00"
+  },
+  {
+    "id": "88367c245c8a",
+    "title": "Account Executive, Commercial - Private Equity",
+    "organization": "Zscaler",
+    "category": "estagios",
+    "summary": "Zscaler — sales. Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyb...",
+    "url": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614",
+    "source": "RemoteOK",
+    "action_label": "Candidatar-se",
+    "eligibility": {
+      "summary": "Vaga remota; verifique requisitos no link oficial.",
+      "any_university": true,
+      "free": true,
+      "remuneration": true,
+      "benefits": "Remuneração (ver vaga)"
+    },
+    "modality": "online",
+    "location": "US Only",
+    "scope": "internacional",
+    "area": "Desenvolvimento e Tech",
+    "deadline": null,
+    "status": "OPEN",
+    "language": "en",
+    "collected_at": "2027-01-01T14:33:43.724922+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.724922+00:00"
   },
   {
     "id": "2950c551c91a",
@@ -880,8 +958,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:56.697927+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.697927+00:00"
+    "collected_at": "2027-01-01T14:33:43.725914+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.725914+00:00"
   },
   {
     "id": "985178b0c87a",
@@ -906,8 +984,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:56.698505+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.698505+00:00"
+    "collected_at": "2027-01-01T14:33:43.726548+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.726548+00:00"
   },
   {
     "id": "082e2e9d20e5",
@@ -932,8 +1010,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:56.698751+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.698751+00:00"
+    "collected_at": "2027-01-01T14:33:43.726823+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.726823+00:00"
   },
   {
     "id": "a21d14a5243f",
@@ -958,8 +1036,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:56.699091+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.699091+00:00"
+    "collected_at": "2027-01-01T14:33:43.727210+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.727210+00:00"
   },
   {
     "id": "c11d622f8378",
@@ -984,8 +1062,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:56.699606+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.699606+00:00"
+    "collected_at": "2027-01-01T14:33:43.727797+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.727797+00:00"
   },
   {
     "id": "c8e18dac7b0b",
@@ -1010,8 +1088,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:56.700356+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.700356+00:00"
+    "collected_at": "2027-01-01T14:33:43.728654+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.728654+00:00"
   },
   {
     "id": "d052de07738f",
@@ -1036,8 +1114,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:56.700880+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.700880+00:00"
+    "collected_at": "2027-01-01T14:33:43.729257+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.729257+00:00"
   },
   {
     "id": "df7dd8934517",
@@ -1062,8 +1140,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:56.701209+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.701209+00:00"
+    "collected_at": "2027-01-01T14:33:43.729645+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.729645+00:00"
   },
   {
     "id": "bfa63bb24bef",
@@ -1088,8 +1166,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:56.701511+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.701511+00:00"
+    "collected_at": "2027-01-01T14:33:43.729973+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.729973+00:00"
   },
   {
     "id": "15fea72f2b9a",
@@ -1114,8 +1192,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:56.701873+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.701873+00:00"
+    "collected_at": "2027-01-01T14:33:43.730384+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.730384+00:00"
   },
   {
     "id": "c694482aecad",
@@ -1140,8 +1218,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:56.702336+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.702336+00:00"
+    "collected_at": "2027-01-01T14:33:43.730914+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.730914+00:00"
   },
   {
     "id": "d248b03a33ff",
@@ -1166,86 +1244,8 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:56.702830+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.702830+00:00"
-  },
-  {
-    "id": "29678c829b1b",
-    "title": "Sales Engineering Director - Emerging Markets",
-    "organization": "Zscaler",
-    "category": "estagios",
-    "summary": "Zscaler — programming. Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers fr...",
-    "url": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "EMEA",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2027-01-01T05:31:56.703378+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.703378+00:00"
-  },
-  {
-    "id": "00fed7e0aac4",
-    "title": "Regional Director Enterprise",
-    "organization": "Zscaler",
-    "category": "estagios",
-    "summary": "Zscaler — exec. Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cybe...",
-    "url": "https://remoteOK.com/remote-jobs/remote-regional-director-enterprise-zscaler-1139588",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2027-01-01T05:31:56.703907+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.703907+00:00"
-  },
-  {
-    "id": "03ee01da315b",
-    "title": "Insider Threat Investigator",
-    "organization": "Robinhood",
-    "category": "estagios",
-    "summary": "Robinhood — programming. Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. Th...",
-    "url": "https://remoteOK.com/remote-jobs/remote-insider-threat-investigator-robinhood-1139587",
-    "source": "RemoteOK",
-    "action_label": "Candidatar-se",
-    "eligibility": {
-      "summary": "Vaga remota; verifique requisitos no link oficial.",
-      "any_university": true,
-      "free": true,
-      "remuneration": true,
-      "benefits": "Remuneração (ver vaga)"
-    },
-    "modality": "online",
-    "location": "US Only",
-    "scope": "internacional",
-    "area": "Desenvolvimento e Tech",
-    "deadline": null,
-    "status": "OPEN",
-    "language": "en",
-    "collected_at": "2027-01-01T05:31:56.704501+00:00",
-    "last_verified_at": "2027-01-01T05:31:56.704501+00:00"
+    "collected_at": "2027-01-01T14:33:43.731486+00:00",
+    "last_verified_at": "2027-01-01T14:33:43.731486+00:00"
   },
   {
     "id": "ab9646b8882b",
@@ -1270,7 +1270,7 @@
     "deadline": null,
     "status": "OPEN",
     "language": "en",
-    "collected_at": "2027-01-01T05:31:57.795948+00:00",
-    "last_verified_at": "2027-01-01T05:31:57.795948+00:00"
+    "collected_at": "2027-01-01T14:33:44.832468+00:00",
+    "last_verified_at": "2027-01-01T14:33:44.832468+00:00"
   }
 ]
